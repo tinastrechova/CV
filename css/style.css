@@ -343,6 +343,10 @@ body {
   color: #000;
   font-style: italic;
   font-size: 14px;
+  text-align: right;
+  margin-left: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .cv2-tags {
