@@ -157,14 +157,16 @@ if (typeof milniky !== 'undefined' && document.getElementById('milestone-section
   // ── Timeline ──
   const timelineTrack = document.getElementById('timeline-track');
   const timelineHead  = document.getElementById('timeline-head');
+  const maxIndex      = milniky.cz.length - 1;
+  timelineHead.setAttribute('aria-valuemax', maxIndex);
 
   function updateHeadPosition(index) {
-    timelineHead.style.left = (8 + index / 18 * 76) + '%';
+    timelineHead.style.left = (8 + index / maxIndex * 76) + '%';
     timelineHead.src = index % 2 !== 0 ? 'assets/hlava_1.png' : 'assets/hlava_2.png';
   }
 
   function setMilnikDirect(index) {
-    index = Math.max(0, Math.min(18, index));
+    index = Math.max(0, Math.min(maxIndex, index));
     if (index === currentIndex) return;
     currentIndex = index;
     zobrazMilnik(currentIndex, currentLang);
@@ -172,7 +174,7 @@ if (typeof milniky !== 'undefined' && document.getElementById('milestone-section
   }
 
   function setMilnikFade(index) {
-    index = Math.max(0, Math.min(18, index));
+    index = Math.max(0, Math.min(maxIndex, index));
     if (index === currentIndex) return;
     const milImg     = document.getElementById('milestone-image');
     const milContent = document.getElementById('milestone-content');
@@ -190,7 +192,7 @@ if (typeof milniky !== 'undefined' && document.getElementById('milestone-section
   function indexFromX(clientX) {
     const rect = timelineTrack.getBoundingClientRect();
     const x = Math.max(0, Math.min(clientX - rect.left, rect.width));
-    return Math.round((x / rect.width - 0.08) / 0.76 * 18);
+    return Math.round((x / rect.width - 0.08) / 0.76 * maxIndex);
   }
 
   timelineTrack.addEventListener('click', e => {
