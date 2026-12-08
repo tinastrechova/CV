@@ -59,7 +59,7 @@ const cvData = {
         { nazev: "Miro", uroven: "Středně pokročilá" },
         { nazev: "Canva", uroven: "Pokročilá" },
         { nazev: "Slack / Teams", uroven: "Středně pokročilá" },
-        { nazev: "Claude (Projects, Claude Code)", uroven: "Mírně pokročilá" }
+        { nazev: "Claude (Projects, Code)", uroven: "Středně pokročilá" }
       ],
       kompetence: [
         "Kreativita", "Designové myšlení", "Koordinace", "Empatie",
@@ -82,7 +82,7 @@ const cvData = {
         { nazev: "Exploring ASP's role in young people's sense of belonging", zdroj: "Horizon Europe project", odkaz: null },
         { nazev: "Whose Future Is It? Transition Design Students Confront a National Ban on Youth Social Media", zdroj: null, odkaz: null },
         { nazev: "Cohabitation and Confrontation: An Annotated Portfolio of Four Design Probes", zdroj: null, odkaz: null },
-        { nazev: "Když AI asistent zklame: rozpad mentálního modelu hlasového AI asistenta a důvěry v něj u uživatelů s hendikepem", zdroj: null, odkaz: null }
+        { nazev: "When an AI Assistant Lets You Down: Breakdown of Mental Models of and Trust in a Voice AI Assistant among Users with Disabilities", zdroj: null, odkaz: null }
       ],
       nadpisy: {
         jazyky: "Jazyky",
@@ -154,7 +154,7 @@ const cvData = {
         { nazev: "Miro", uroven: "Intermediate" },
         { nazev: "Canva", uroven: "Advanced" },
         { nazev: "Slack / Teams", uroven: "Intermediate" },
-        { nazev: "Claude (Projects, Claude Code)", uroven: "Basic" }
+        { nazev: "Claude (Projects, Code)", uroven: "Intermediate" }
       ],
       kompetence: [
         "Creativity", "Design thinking", "Coordination", "Empathy",
