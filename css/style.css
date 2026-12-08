@@ -1035,6 +1035,8 @@ a.cv2-pub-title:hover {
   line-height: 1.6;
   display: flex;
   align-items: center;
+  text-align: justify;
+  hyphens: auto;
 }
 
 #contacts-info {
@@ -1097,7 +1099,7 @@ a.cv2-pub-title:hover {
   #contacts-bio {
     display: block;
     font-size: 16px;
-    text-align: left;
+    text-align: justify;
   }
 }
 
@@ -1128,6 +1130,23 @@ a.cv2-pub-title:hover {
   #contacts-info {
     width: 100%;
     box-sizing: border-box;
+  }
+  #contacts-info {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #contacts-bio {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  #contacts-info {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
