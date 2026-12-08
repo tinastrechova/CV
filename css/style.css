@@ -410,11 +410,14 @@ body {
   font-size: 15px;
   font-weight: 600;
   color: #000;
+}
+
+a.cv2-pub-title {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.cv2-pub-title:hover {
+a.cv2-pub-title:hover {
   opacity: 0.7;
 }
 
