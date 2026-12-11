@@ -78,7 +78,7 @@ const cvData = {
         { nazev: "Thus Spoke 01. Prufrock", zdroj: "Brno Arts Collective", odkaz: "https://www.instagram.com/p/DOBaUORCL1Q/" }
       ],
       publikaceVProcesu: [
-        { nazev: "Ethical Aspects of Education Immersive eXtended Reality Technologies in the 21st century", zdroj: "Systematic Literature Review", odkaz: null },
+        { nazev: "Ethical Aspects of Educational Immersive eXtended Reality Technologies in the 21st Century", zdroj: "Systematic Literature Review", odkaz: null },
         { nazev: "Exploring ASP's role in young people's sense of belonging", zdroj: "Horizon Europe project", odkaz: null },
         { nazev: "To ban, or to design better? Teaching transition design through a live controversy", zdroj: null, odkaz: null },
         { nazev: "Artifacts as Probes: Designing a One-Semester Constructive Design Research Course", zdroj: null, odkaz: null },
@@ -173,7 +173,7 @@ const cvData = {
         { nazev: "Thus Spoke 01. Prufrock", zdroj: "Brno Arts Collective", odkaz: "https://www.instagram.com/p/DOBaUORCL1Q/" }
       ],
       publikaceVProcesu: [
-        { nazev: "Ethical Aspects of Education Immersive eXtended Reality Technologies in the 21st century", zdroj: "Systematic Literature Review", odkaz: null },
+        { nazev: "Ethical Aspects of Educational Immersive eXtended Reality Technologies in the 21st Century", zdroj: "Systematic Literature Review", odkaz: null },
         { nazev: "Exploring ASP's role in young people's sense of belonging", zdroj: "Horizon Europe project", odkaz: null },
         { nazev: "To ban, or to design better? Teaching transition design through a live controversy", zdroj: null, odkaz: null },
         { nazev: "Artifacts as Probes: Designing a One-Semester Constructive Design Research Course", zdroj: null, odkaz: null },
