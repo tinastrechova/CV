@@ -80,8 +80,8 @@ const cvData = {
       publikaceVProcesu: [
         { nazev: "Ethical Aspects of Education Immersive eXtended Reality Technologies in the 21st century", zdroj: "Systematic Literature Review", odkaz: null },
         { nazev: "Exploring ASP's role in young people's sense of belonging", zdroj: "Horizon Europe project", odkaz: null },
-        { nazev: "Whose Future Is It? Transition Design Students Confront a National Ban on Youth Social Media", zdroj: null, odkaz: null },
-        { nazev: "Cohabitation and Confrontation: An Annotated Portfolio of Four Design Probes", zdroj: null, odkaz: null },
+        { nazev: "To ban, or to design better? Teaching transition design through a live controversy", zdroj: null, odkaz: null },
+        { nazev: "Artifacts as Probes: Designing a One-Semester Constructive Design Research Course", zdroj: null, odkaz: null },
         { nazev: "When an AI Assistant Lets You Down: Breakdown of Mental Models of and Trust in a Voice AI Assistant among Users with Disabilities", zdroj: null, odkaz: null }
       ],
       nadpisy: {
@@ -175,8 +175,8 @@ const cvData = {
       publikaceVProcesu: [
         { nazev: "Ethical Aspects of Education Immersive eXtended Reality Technologies in the 21st century", zdroj: "Systematic Literature Review", odkaz: null },
         { nazev: "Exploring ASP's role in young people's sense of belonging", zdroj: "Horizon Europe project", odkaz: null },
-        { nazev: "Whose Future Is It? Transition Design Students Confront a National Ban on Youth Social Media", zdroj: null, odkaz: null },
-        { nazev: "Cohabitation and Confrontation: An Annotated Portfolio of Four Design Probes", zdroj: null, odkaz: null },
+        { nazev: "To ban, or to design better? Teaching transition design through a live controversy", zdroj: null, odkaz: null },
+        { nazev: "Artifacts as Probes: Designing a One-Semester Constructive Design Research Course", zdroj: null, odkaz: null },
         { nazev: "When an AI Assistant Lets You Down: Breakdown of Mental Models of and Trust in a Voice AI Assistant among Users with Disabilities", zdroj: null, odkaz: null }
       ],
       nadpisy: {
