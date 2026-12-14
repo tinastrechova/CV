@@ -17,8 +17,7 @@
       predchozi: 'Předchozí obrázek',
       dalsi: 'Další obrázek',
       snimek: (i, n) => `${i} z ${n}`,
-      nenalezeno: 'Projekt nebyl nalezen.',
-      pripnuto: 'Připnuto'
+      nenalezeno: 'Projekt nebyl nalezen.'
     },
     en: {
       vse: 'All',
@@ -30,8 +29,7 @@
       predchozi: 'Previous image',
       dalsi: 'Next image',
       snimek: (i, n) => `${i} of ${n}`,
-      nenalezeno: 'Project not found.',
-      pripnuto: 'Pinned'
+      nenalezeno: 'Project not found.'
     }
   };
 
@@ -129,7 +127,6 @@
       a.href = 'projekt.html?id=' + encodeURIComponent(projekt.id);
       a.appendChild(nahledovyObrazek(projekt));
       const txt = el('div', 'projekt-karta-text');
-      if (pinned) txt.appendChild(el('p', 'projekt-karta-pripnuto', UI.cz.pripnuto));
       txt.appendChild(el('h2', 'projekt-karta-nazev', projekt.nazev));
       txt.appendChild(el('p', 'projekt-karta-spec', projekt.specifikace));
       if (projekt.stitky.length) txt.appendChild(seznamStitku(projekt.stitky, 'projekt-stitky'));

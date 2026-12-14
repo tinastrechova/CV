@@ -1366,14 +1366,6 @@ a.cv2-pub-title:hover {
   margin-top: 0;
 }
 
-.projekt-karta-pripnuto {
-  font-size: 13px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin: 0 0 6px 0;
-}
-
 /* Detail projektu */
 #projekt-detail {
   max-width: 760px;
