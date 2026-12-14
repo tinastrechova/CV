@@ -137,7 +137,12 @@ const projekty = {
       "nazev": "Sociální sítě pro mladé, ne proti nim",
       "specifikace": "Transition design výzkum pro poslankyni Irenu Ferčíkovou Konečnou, 2026",
       "text": "<p>Jak efektivně regulovat sítě pro mladé lidi? S touto otázkou se na nás v předmětu Design v souvislostech obrátila poslankyně Irena Ferčíková Konečná. V souvislosti s Aktem o digitálních službách (DSA) se v Česku začalo uvažovat o omezení sociálních sítí pro děti mladší 15 let a zadavatelka chtěla zjistit, jak se k tomu staví ti, kterých by se zákaz dotkl nejvíc.</p><p>V šestičlenném týmu jsme začali rešerší a rozhovorem s výzkumnicí Annou Ševčíkovou z Masarykovy univerzity. Ukázalo se, že většina dětí mladších 13 let sítě používá navzdory věkovým limitům a že plošné zákazy často selhávají: děti je obcházejí a mezi nimi a dospělými se vytrácí důvěra. Zatímco platformy soutěží o pozornost a zisk, teenageři od nich chtějí hlavně společné zážitky, blízkost a bezpečí ve vztazích.</p><p>Pracovali jsme metodou transition designu, který nevnímá problém izolovaně, ale jako součást širšího kontextu. Vyšli jsme ze dvou os nejistoty: jak silně stát přístup mladých k sítím reguluje a jestli design sítí potřeby mladých lidí naplňuje, nebo je zneužívá. Na tomto základě jsme vytvořili čtyři spekulativní scénáře budoucnosti, které se staly jádrem devadesátiminutového workshopu pro žáky 7. až 9. tříd. Děti se vžily do příběhu, pojmenovaly své emoce a navrhovaly podobu vlastních sociálních sítí podle jednotlivých scénářů.</p><p>Dospívající téměř jednomyslně chtěli efektivní upozornění na čas strávený na sítích, které by je motivovalo sítě odložit stranou. Otevřeně přiznali, že zákaz by obcházeli. Bylo tak zřejmé, že změny je potřeba zavádět postupně, počínaje generacemi, které k sociálním sítím zatím nemají silně vybudovaný vztah, a podpořit je vzděláváním o smyslu regulací a o tom, proč jsou pro mladé přínosné. Algoritmy ale zrušit nechtěli, protože sítě bez nich jsou nudné. Scénáře s regulovanými algoritmy v nich přitom vyvolávaly klid a úlevu. Cílem je tedy navrhnout sítě pro mladé, které zůstanou zábavné, ale na kterých se budou moct cítit bezpečně.</p><p>Výsledné systémové poznatky jsme prezentovali přímo zadavatelce, aby se hlasy teenagerů propsaly až do parlamentního rozhodování. Na projekt navazuje článek <em>To ban, or to design better? Teaching transition design through a live controversy</em>, který je teď v recenzním řízení.</p><p>Celý postup, scénáře včetně videí, scénář workshopu a pracovní listy najdeš v <a href=\"https://docs.google.com/presentation/d/1Hu94aTiQBuHRGgJzRwH_AA7iuQh6aVzs/\" target=\"_blank\" rel=\"noopener\">naší prezentaci</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/socialni-site-pro-mlade/socialni-site-pro-mlade-1.jpg",
+          "alt": "Koláž: ruka drží mobil s videohovorem na pozadí zeleného binárního kódu, dole lidé při workshopu nad pracovními listy."
+        }
+      ]
     },
     {
       "id": "bibo",
@@ -149,7 +154,12 @@ const projekty = {
       "nazev": "BíBo",
       "specifikace": "Kritický design o (ne)rodičovství, 2026",
       "text": "<p>Co se stane, když ticho mezi generacemi a společenský tlak kolem (ne)rodičovství promluví hlasem nevinného plyšáka? Klesající porodnost se ve veřejné debatě často redukuje na otázku peněz nebo motivace. Ve skutečnosti jde o zapeklitý problém, ve kterém se osobní pocity protínají s ekonomikou, genderovými normami, environmentální úzkostí i tlakem okolí. Místo hledání jednoho „správného“ řešení jsme v předmětu Constructive design research vytvořily BíBa: plyšáka, který se nastěhuje lidem domů a klade jim otázky, které si o rodičovství většinou zapomínají pokládat.</p><p>Chtěly jsme odlehčit tlak na bezdětné, zpochybnit samozřejmost touhy po dětech a pomoct lidem ukotvit vlastní postoj, aby měli pevnější půdu pod nohama při další rundě otázek na rodinné oslavě. Zároveň měl BíBo pomoct zamyslet se, jestli je pro ně zásadní mít biologického potomka, nebo by jim mohla dávat smysl i jiná forma rodičovství: adopce, pěstounství nebo třeba role aktivní tety či strejdy, která pomáhá s výchovou dětí přátel.</p><p>BíBo existuje ve dvou ručně šitých verzích. Uvnitř má ohřívatelný vak s rýží, který simuluje tělesné teplo, a micro:bit s reproduktorem. Když s ním člověk zatřese, ozve se dětským hlasem jedna z otázek, které jsme formulovaly na základě dotazníku se 111 odpověďmi. Kontrast je záměrný: roztomilý objekt, ze kterého zní nekompromisní a emočně tíživé otázky.</p><p>V šestičlenném týmu jsme BíBa v červnu a červenci 2026 poslaly jako kulturní sondu do osmi domácností lidí s velmi různými postoji k rodičovství, od vědomě bezdětných přes čerstvé rodiče po seniorku s vnoučaty. Každá domácnost s ním strávila dva až čtyři dny a spolu s ním dostala brožuru s prostorem pro reflexi a kontakty na organizace poskytující psychickou podporu. Následovaly hloubkové rozhovory, které jsme zpracovaly interpretativní fenomenologickou analýzou.</p><p>Nejzajímavější zjištění bylo, že materiálem pro reflexi nebyly jen samotné otázky, ale i vztah k BíBovi. Pro někoho byl jen nástrojem, pro jiného spolubydlícím, nebo dokonce skoro dítětem. Jednoho respondenta dětský hlas postavil do role rodiče, kterou vědomě odmítá, a vyvolal v něm tělesnou úzkost. Seniorka o BíBa naopak s radostí pečovala „jako o kočku“. Třesení, původně jen jediné funkční technické řešení, se mnohým dostalo do rozporu s tím, co jim BíBo připomínal: „s dítětem bych taky netřepal“. BíBo tak v malém měřítku inscenoval situaci péče. Povinné plošné nasazení by respondenti odmítli. Jako dobrovolný společník ale BíBo uměl to, oč nám šlo nejvíc: otevřít rozhovory o rodičovství doma, s partnery i sám se sebou.</p><p>Ve výzkumu pokračujeme dál. BíBo je jednou ze čtyř sond v článku <em>Artifacts as Probes: Designing a One-Semester Constructive Design Research Course</em>, který je teď v recenzním řízení, a chystáme s ním příspěvek na konferenci <a href=\"https://researchthroughdesign.org/call-for-contributions/\" target=\"_blank\" rel=\"noopener\">Research Through Design 2027</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/bibo/bibo-1.jpg",
+          "alt": "Dvě ručně šité plyšové postavičky BíBo na oranžové posteli."
+        }
+      ]
     },
     {
       "id": "cori",
@@ -200,7 +210,12 @@ const projekty = {
       "nazev": "Přístupnost KUMSTu",
       "specifikace": "Výzkum přístupnosti brněnského kreativního hubu, 2025",
       "text": "<p>Brněnský kreativní hub <a href=\"https://www.kumstbrno.cz/\" target=\"_blank\" rel=\"noopener\">KUMST</a> chce být otevřený a inkluzivní pro různé skupiny návštěvníků. V předmětu Uživatelský design jsme proto ve tříčlenném týmu zkoumali, jak přístupné jsou jeho služby v přízemí, tedy podpora podnikání, akce a cowork, pro nevidomé, vozíčkáře a rodiče s malými dětmi. Přístupnost jsme neposuzovali jen technicky, ale skrze uživatelské testování přímo v prostorách KUMSTu.</p><p>S osmi participanty, třemi nevidomými, třemi uživateli mechanického vozíku a dvěma rodiči s dětmi do tří let, jsme prošli modelové situace a navázali na ně kontextovými rozhovory. Největší společné bariéry se ukázaly už u vstupu: těžké vstupní dveře, schody mezi patry i uvnitř nich a chybějící informace o tom, jak je budova rozložená. Nevidomí účastníci kliku nad madlem nenahmatali a mimo výzkum by nejspíš raději odešli. Toalety bez hmatového značení museli hledat naslepo a nepomohla jim ani fotočtečka s umělou inteligencí. Rodiče s kočárkem se zase cítili, jako by v prostoru překáželi.</p><p>Nejsilnějším zjištěním ale bylo, že lidé s hendikepem často zažívají z neznámých prostor takovou nejistotu, že na nová místa raději vůbec nejdou. Doporučili jsme proto vytvořit na webu KUMSTu podrobného průvodce přístupnosti s popisem místností, tras a praktických informací pro plánování návštěvy. Druhým klíčovým bodem je kultura vítání: personál, který je na návštěvníky se speciálními potřebami připravený a pomoc nabízí, ale nevnucuje. KUMST má v plánu některá z navržených opatření realizovat.</p><p>Všechna zjištění a doporučení najdeš v <a href=\"https://drive.google.com/file/d/18y0mKpocaebakBt5tsUjNANEBcxThicQ/view?usp=sharing\" target=\"_blank\" rel=\"noopener\">prezentaci výsledků výzkumu</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/pristupnost-kumst/pristupnost-kumst-1.jpg",
+          "alt": "Logo KUMSTu: stříbrné tekuté písmeno K na modrofialovém pozadí."
+        }
+      ]
     },
     {
       "id": "worship-nature",
@@ -248,7 +263,7 @@ const projekty = {
       "obrazky": [
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-1.jpg",
-          "alt": "Koláž z Nepálu: Himálaj, stúpa a chrámy, v popředí mnišky a lidé z cest."
+          "alt": "Opice s mládětem na zábradlí nad chrámem Pašupatináth v Káthmándú, v pozadí zasněžené Himálaje a nápis Eat Pray Slay."
         }
       ]
     },
@@ -262,7 +277,12 @@ const projekty = {
       "nazev": "The Sisterhood Ring",
       "specifikace": "Chytrý prsten pro bezpečí blízkých, 2022",
       "text": "<p>V nepříjemných nebo nebezpečných situacích bývá těžké, riskantní, nebo dokonce kontraproduktivní požádat o pomoc nahlas. Během Erasmu na Tallinn University jsme proto v předmětu Ambient Computing v mezinárodním týmu navrhly The Sisterhood Ring: chytrý prsten, který propojuje přátele, partnery a blízké a umožňuje jim nenápadně komunikovat svůj bezpečnostní stav. Na rozdíl od existujících prstenů s panickým tlačítkem nepočítá jen s krajní nouzí, ale i s nejistými chvílemi, kdy zásah policie není na místě.</p><p>Prsten rozlišuje čtyři gesta. Poklepáním se zeptáš „Jsi v pořádku?“, dvojitým ťuknutím odpovíš „Jsem OK“ vibrací připomínající tlukot srdce, stiskem vzkážeš „Zavolej mi!“ a otočením prstenu spustíš nouzový signál. Ten se u druhé osoby opakuje rychlými a silnými vibracemi, dokud neotevře aplikaci s polohou, živým zvukovým záznamem a možnostmi od zavolání přes objednání taxi po přivolání záchranky. Prst jsme zvolily proto, že ruce jsou na vibrace velmi citlivé, většinou je nic nezakrývá a poskytují prostor pro nenápadnou a jednoduchou interakci. Prsten navíc sám o sobě symbolizuje pouto.</p><p>Koncept jsme rozpracovaly od přesné intenzity a frekvence vibračních vzorců až po vnitřní uspořádání: titanové tělo vhodné i pro alergiky, silové senzory a gyroskop na rozpoznání gest, vibrační motorek, Bluetooth a bezdrátové nabíjení. Vznikl fyzický lo-fi prototyp i prototyp mobilní aplikace.</p><p>Celý koncept najdeš v <a href=\"https://docs.google.com/presentation/d/1Eii-au5ROIHljNlLZs0uKnsLp5cnnxY5Bl3fLkPvdMg/\" target=\"_blank\" rel=\"noopener\">prezentaci</a> (v angličtině) a jak by prsten fungoval v praxi, ukazují <a href=\"https://drive.google.com/file/d/1jixyT_FAA8ijlHHP5VcQY7wuVhFNpaTK/view\" target=\"_blank\" rel=\"noopener\">videoscénáře</a>.</p>",
-      "obrazky": [],
+      "obrazky": [
+        {
+          "src": "assets/projekty/sisterhood-ring/sisterhood-ring-1.jpg",
+          "alt": "Ruka s černým prstenem se dvěma červenými body, druhá ruka se ho dotýká, na korálově červeném pozadí."
+        }
+      ],
       "videa": [
         {
           "url": "https://drive.google.com/file/d/1jixyT_FAA8ijlHHP5VcQY7wuVhFNpaTK/preview",
@@ -279,7 +299,12 @@ const projekty = {
       "nazev": "Vylité duše",
       "specifikace": "Audiovizuální instalace o příbězích zpoza baru, 2022",
       "text": "<p>Číšnice, kamarádka, psycholožka i DJka. Za barem člověk hraje spoustu rolí a vyslechne příběhy, které by jinde nikdo neřekl nahlas. Po třech letech intenzivní práce v brněnském jazzovém baru U Kouřícího Králíka se ve mně usadily noční směny i lidé, kteří v alkoholu utápěli své starosti. Vymazat se nedaly, šlo je jen přijmout a zpracovat.</p><p>Instalace Vylité duše, která vznikla v ateliéru Environmentu na FaVU VUT, nabízí divákům ochutnat kousek tohoto vzdáleného koutu mysli. Na zaoblený barový pult jsem opakovaně pokládala papír, do kterého se obtiskly pivní sklenice, rozlité panáky i smítka tabáku. Instalaci pak tvořily tyto otisky ve třech provedeních pod sebou, doprovázené audio příběhy zpoza baru.</p><p>Audio příběhy si můžete <a href=\"https://drive.google.com/drive/folders/113pM27tCMtfd_YNu3rcUE3O1dhVtg7iW\" target=\"_blank\" rel=\"noopener\">poslechnout tady</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/vylite-duse/vylite-duse-1.jpg",
+          "alt": "Žena sedí ve žlutém křesle zády k nám a dívá se na zeď s otisky v prázdné staré místnosti."
+        }
+      ]
     },
     {
       "id": "vytah",
@@ -290,7 +315,12 @@ const projekty = {
       "nazev": "Výtah",
       "specifikace": "Performativní přednáška o noci a dni strávených ve výtahu, 2021",
       "text": "<p>Bydlím ve městě. Ve městě plném lidí a chaosu, jehož jsem součástí. Pak jdu domů a nechávám se vynášet do svého osobního světa, světa, který není vázán na společenské konvence. A mezi tím je výtah, který nás jako nějaký Cháron přemísťuje z jednoho světa do druhého. Proplouvá kolem osobních světů lidí, abychom se o ně nemuseli zajímat. Co je nám po tom, jaké jsou životy, identity a nátury lidí, se kterými bydlíme? Doma chceme být sami sebou, maximálně s rodinou či spolubydlícími. Kdo jsou ti druzí, kteří chodí po chodbách a se kterými vždycky prohodíme jen nějakou slušnou frázi, aby se neřeklo, to už nás nezajímá.</p><p>A tak jsem si řekla, že chci trochu poznat, s kým vlastně bydlím, a přestat být ignorant, který radši jde po schodech, když vidí někoho čekat na výtah, aby se vyhnul trapným chvílím, z nichž přímo vyzařuje nezájem o toho druhého, a o půlnoci jsem se zavřela do výtahu.</p><p>Ve výtahu jsem strávila noc i následující den. Snažila jsem se spát na dece a budil mě každý zvuk, jezdila jsem nahoru a dolů a povídala si se sousedy, kteří nastupovali a vystupovali. Některé z nich moje chování znepokojilo a ptali se, jestli nemají zavolat policii, záchranku nebo mámě. Přišly i chvíle paniky, kdy se stěny ve tmě začaly přibližovat. Z krátkých setkání s opravářem, domovníkem, pánem v klobouku i sousedkou s kočárkem se ale postupně stávaly malé sousedské vztahy a nepřístupní sousedé se mi začali až překvapivě otevírat.</p><p>Celý zážitek jsem pak převyprávěla v performativní přednášce v ateliéru Environmentu na FaVU VUT a její záznam i překvapivý konec si můžete <a href=\"https://drive.google.com/file/d/1cuMtcToVMpraiQjwwxhOwrwelpDTa6QN/view\" target=\"_blank\" rel=\"noopener\">poslechnout zde</a>.</p>",
-      "obrazky": [],
+      "obrazky": [
+        {
+          "src": "assets/projekty/vytah/vytah-1.jpg",
+          "alt": "Selfie v zrcadle výtahu: zívající já v mikině a s dekou přes ramena."
+        }
+      ],
       "videa": [
         {
           "url": "https://drive.google.com/file/d/1altXPaXPnW1z6DAZLrxrSWsTQFdtr5lF/preview",
@@ -306,7 +336,12 @@ const projekty = {
       "nazev": "Portrét s ohledem na pozadí",
       "specifikace": "Videoportrét, přijímací úkol na FaVU VUT, 2021",
       "text": "<p>Zadání znělo jasně: portrét v libovolném médiu, s ohledem na pozadí/kontext portrétovaného. Přišlo mi to vtipné a rozhodla jsem se ho tedy vzít doslova: celý jeden den jsem natáčela pozadí své maminky. Video vznikalo během covidu, kdy jsme žili na naší chatě. Doprovází ho písnička <em>Nejlíp je doma</em>, kterou maminka jako hudebnice nazpívala v mládí s kapelou Progress Pokrok a která tak vhodně odráží období plošné karantény.</p><p><a href=\"https://drive.google.com/file/d/1hQoPcR-IRayhtc0vQq8H_HBCatF0eonZ/view\" target=\"_blank\" rel=\"noopener\">Videoportrét si můžete prohlédnout tady</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/portret/portret-1.jpg",
+          "alt": "Detail zadní části postavy v šedých legínách, za pasem zastrčený kelímek s pivem."
+        }
+      ]
     }
   ],
   "en": [
@@ -357,7 +392,12 @@ const projekty = {
       "nazev": "Social media for young people, not against them",
       "specifikace": "Transition design research for MP Irena Ferčíková Konečná, 2026",
       "text": "<p>How can social media be regulated effectively for young people? This was the question MP Irena Ferčíková Konečná brought to our Design in Context course. With the Digital Services Act (DSA) in force, the Czech Republic began considering restrictions on social media for children under 15, and she wanted to find out how those most affected by a ban feel about it.</p><p>Our team of six started with desk research and an interview with Masaryk University researcher Anna Ševčíková. We found that most children under 13 use social media despite age limits, and that blanket bans often fail: children get around them, and trust between them and adults erodes. While platforms compete for attention and profit, teenagers mainly want shared experiences, closeness and safety in their relationships.</p><p>We worked with transition design, which sees a problem not in isolation but within its wider context. We started from two axes of uncertainty: how strictly the state regulates young people's access to social media, and whether platform design meets young people's needs or exploits them. On this basis, we created four speculative future scenarios, which became the core of a 90-minute workshop for pupils aged 12 to 15. The children stepped into the stories, named their emotions and designed their own social networks for each scenario.</p><p>The teenagers almost unanimously wanted effective screen-time notifications that would motivate them to put social media aside. They openly admitted they would get around a ban. It became clear that change needs to be introduced gradually, starting with generations who haven't yet formed a strong attachment to social media, and supported by education about why regulation exists and how it benefits young people. But they didn't want algorithms gone, because social media without them is boring. At the same time, the scenarios with regulated algorithms made them feel calm and relieved. The goal, then, is to design social media for young people that stays fun but where they can feel safe.</p><p>We presented the resulting systemic insights directly to the MP, so that teenagers' voices could feed into parliamentary decision-making. The project led to the paper <em>To ban, or to design better? Teaching transition design through a live controversy</em>, which is currently under review.</p><p>The whole process, the scenarios with their videos, the workshop script and the worksheets are all in <a href=\"https://docs.google.com/presentation/d/1Hu94aTiQBuHRGgJzRwH_AA7iuQh6aVzs/\" target=\"_blank\" rel=\"noopener\">our presentation</a> (in Czech).</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/socialni-site-pro-mlade/socialni-site-pro-mlade-1.jpg",
+          "alt": "Collage: a hand holding a phone with a video call against green binary code, below people at a workshop with worksheets."
+        }
+      ]
     },
     {
       "id": "bibo",
@@ -369,7 +409,12 @@ const projekty = {
       "nazev": "BíBo",
       "specifikace": "Critical design on (non-)parenthood, 2026",
       "text": "<p>What happens when the silence between generations and the social pressure around (non-)parenthood speak in the voice of an innocent plush toy? Falling birth rates are often reduced in public debate to a question of money or motivation. In reality, it is a wicked problem where personal feelings intersect with economics, gender norms, environmental anxiety and social pressure. Instead of searching for one “right” solution, we created BíBo in our Constructive Design Research course: a plush toy that moves into people's homes and asks them questions about parenthood they usually forget to ask themselves.</p><p>We wanted to ease the pressure on people without children, question the taken-for-granted desire to have them, and help people ground their own stance, so they feel steadier at the next round of questions at a family gathering. BíBo was also meant to help them consider whether having a biological child really matters to them, or whether another form of parenthood might suit them: adoption, foster care, or being an active aunt or uncle who helps raise friends' children.</p><p>BíBo exists in two hand-sewn versions. Inside, there is a heatable rice pack that simulates body warmth, and a micro:bit with a speaker. When you shake it, it asks, in a child's voice, one of the questions we developed from a survey with 111 responses. The contrast is deliberate: a cute object voicing uncompromising, emotionally heavy questions.</p><p>As a team of six, we sent BíBo as a cultural probe into eight households in June and July 2026, to people with very different attitudes to parenthood, from the consciously child-free to new parents and a grandmother. Each household lived with it for two to four days and received a booklet with space for reflection and contacts for organisations providing mental health support. In-depth interviews followed, which we analysed using interpretative phenomenological analysis.</p><p>The most interesting finding was that people reflected not only on the questions, but on their relationship with BíBo itself. For some it was just a tool, for others a flatmate or almost a child. For one participant, the child's voice cast him in the role of a parent, which he consciously rejects, and triggered a physical sense of anxiety. A grandmother, on the other hand, happily cared for BíBo “like a cat”. Shaking, originally simply the only technical solution that worked, clashed for many with what BíBo reminded them of: “I wouldn't shake a child either.” On a small scale, BíBo staged a situation of care. Participants would reject mandatory, large-scale deployment. But as a voluntary companion, BíBo did what mattered to us most: it opened up conversations about parenthood at home, with partners and with oneself.</p><p>Our research continues. BíBo is one of the four probes in the paper <em>Artifacts as Probes: Designing a One-Semester Constructive Design Research Course</em>, currently under review, and we are preparing a submission for the <a href=\"https://researchthroughdesign.org/call-for-contributions/\" target=\"_blank\" rel=\"noopener\">Research Through Design 2027</a> conference.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/bibo/bibo-1.jpg",
+          "alt": "Two hand-sewn BíBo plush figures on an orange bed."
+        }
+      ]
     },
     {
       "id": "cori",
@@ -420,7 +465,12 @@ const projekty = {
       "nazev": "KUMST accessibility",
       "specifikace": "Accessibility research for a creative hub in Brno, 2025",
       "text": "<p><a href=\"https://www.kumstbrno.cz/en/\" target=\"_blank\" rel=\"noopener\">KUMST</a>, a creative hub in Brno, wants to be open and inclusive to a wide range of visitors. In our User Design course, our team of three explored how accessible its ground-floor services, namely business support, events and coworking, are for blind people, wheelchair users and parents with young children. We didn't assess accessibility only from a technical standpoint, but through user testing directly on KUMST's premises.</p><p>With eight participants, three blind people, three manual wheelchair users and two parents with children under three, we walked through model situations and followed up with contextual interviews. The biggest shared barriers appeared right at the entrance: heavy front doors, stairs between and within floors, and no information about the building's layout. Blind participants couldn't find the door handle above the push bar and, outside the study, would most likely have left. They had to search for the toilets blindly, as there was no tactile signage, and even an AI photo-reading app didn't help. Parents with prams, in turn, felt as though they were in the way.</p><p>The strongest finding, however, was that people with disabilities often feel so uncertain about unfamiliar spaces that they would rather not go at all. We therefore recommended creating a detailed accessibility guide on KUMST's website, describing rooms, routes and practical information for planning a visit. The second key point is a welcome culture: staff who are prepared for visitors with specific needs and offer help without imposing it. KUMST plans to implement some of the proposed measures.</p><p>All findings and recommendations are in <a href=\"https://drive.google.com/file/d/18y0mKpocaebakBt5tsUjNANEBcxThicQ/view?usp=sharing\" target=\"_blank\" rel=\"noopener\">the presentation of our research results</a> (in Czech).</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/pristupnost-kumst/pristupnost-kumst-1.jpg",
+          "alt": "The KUMST logo: a liquid silver letter K on a blue-violet background."
+        }
+      ]
     },
     {
       "id": "worship-nature",
@@ -468,7 +518,7 @@ const projekty = {
       "obrazky": [
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-1.jpg",
-          "alt": "Collage from Nepal: the Himalayas, a stupa and temples, with nuns and people from my travels in the foreground."
+          "alt": "A monkey with its baby on a railing above the Pashupatinath temple in Kathmandu, snowy Himalayas behind and the words Eat Pray Slay."
         }
       ]
     },
@@ -482,7 +532,12 @@ const projekty = {
       "nazev": "The Sisterhood Ring",
       "specifikace": "A smart ring for the safety of loved ones, 2022",
       "text": "<p>In uncomfortable or dangerous situations, asking for help out loud can be hard, risky or even counterproductive. During my Erasmus at Tallinn University, our international team designed The Sisterhood Ring in the Ambient Computing course: a smart ring that connects friends, partners and loved ones and lets them discreetly communicate their safety status. Unlike existing rings with a panic button, it isn't only for emergencies, but also for uncertain moments when police intervention isn't appropriate.</p><p>The ring recognises four gestures. A pat asks “Are you safe?”, a double tap answers “I'm fine” with a heartbeat-like vibration, a squeeze says “Call me!”, and spinning the ring sends an emergency signal. On the other person's ring, it repeats as fast, strong vibrations until they open the app, which shows the location, a live audio recording and options from calling to booking a cab or an ambulance. We chose the finger because hands are highly sensitive to vibration, are usually uncovered and allow for discreet, simple interaction. A ring also symbolises a bond in itself.</p><p>We developed the concept from the exact intensity and frequency of the vibration patterns down to its inner layout: a titanium body suitable for people with allergies, force sensors and a gyroscope to recognise gestures, a vibration motor, Bluetooth and wireless charging. We built a physical low-fidelity prototype and a mobile app prototype.</p><p>The full concept is in <a href=\"https://docs.google.com/presentation/d/1Eii-au5ROIHljNlLZs0uKnsLp5cnnxY5Bl3fLkPvdMg/\" target=\"_blank\" rel=\"noopener\">our presentation</a>, and the <a href=\"https://drive.google.com/file/d/1jixyT_FAA8ijlHHP5VcQY7wuVhFNpaTK/view\" target=\"_blank\" rel=\"noopener\">video scenarios</a> show how the ring would work in practice.</p>",
-      "obrazky": [],
+      "obrazky": [
+        {
+          "src": "assets/projekty/sisterhood-ring/sisterhood-ring-1.jpg",
+          "alt": "A hand wearing a black ring with two red dots, touched by another hand, on a coral red background."
+        }
+      ],
       "videa": [
         {
           "url": "https://drive.google.com/file/d/1jixyT_FAA8ijlHHP5VcQY7wuVhFNpaTK/preview",
@@ -499,7 +554,12 @@ const projekty = {
       "nazev": "Spilled Souls",
       "specifikace": "An audiovisual installation about stories from behind the bar, 2022",
       "text": "<p>Waitress, friend, psychologist and DJ. Behind the bar you play many roles and hear stories that nobody would say out loud anywhere else. After three years of intense work at the Smoking Rabbit jazz bar in Brno, the night shifts and the people drowning their worries in alcohol settled deep inside me. They couldn't be erased, only accepted and processed.</p><p>The installation Spilled Souls, created in the Environment studio at the Faculty of Fine Arts, Brno University of Technology, invites visitors to taste a small part of this distant corner of my mind. Again and again, I laid paper on the curved bar counter, and it took on the prints of beer glasses, spilled shots and specks of tobacco. The installation consisted of these prints in three versions, hung one below the other and accompanied by audio stories from behind the bar.</p><p>You can <a href=\"https://drive.google.com/drive/folders/113pM27tCMtfd_YNu3rcUE3O1dhVtg7iW\" target=\"_blank\" rel=\"noopener\">listen to the audio stories here</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/vylite-duse/vylite-duse-1.jpg",
+          "alt": "A woman sits in a yellow armchair with her back to us, looking at a wall with imprints in an empty old room."
+        }
+      ]
     },
     {
       "id": "vytah",
@@ -510,7 +570,12 @@ const projekty = {
       "nazev": "Elevator",
       "specifikace": "A performative lecture about a night and a day spent in an elevator, 2021",
       "text": "<p>I live in a city. A city full of people and chaos that I am part of. Then I go home and let myself be carried up into my own personal world, a world not bound by social conventions. And in between there is the elevator, which, like some Charon, ferries us from one world to the other. It floats past people's personal worlds so that we don't have to take an interest in them. What do we care about the lives, identities and natures of the people we live with? At home we want to be ourselves, at most with family or flatmates. Who the others are, the ones who walk the corridors and with whom we only ever exchange some polite phrase for the sake of it, no longer interests us.</p><p>So I told myself I wanted to get to know a little who I actually live with, and stop being the ignorant one who would rather take the stairs on seeing someone waiting for the elevator, just to avoid those awkward moments radiating indifference towards the other person, and at midnight I shut myself into the elevator.</p><p>I spent the night and the following day in the elevator. I tried to sleep on a blanket and woke at every sound, rode up and down and chatted with neighbours as they got on and off. Some of them were alarmed by my behaviour and asked whether they should call the police, an ambulance or my mum. There were moments of panic, too, when the walls began to close in in the dark. But brief encounters with a repairman, a caretaker, a man in a hat and a neighbour with a pram gradually turned into small neighbourly relationships, and once guarded neighbours began to open up to me in surprising ways.</p><p>I then retold the whole experience in a performative lecture in the Environment studio at the Faculty of Fine Arts, Brno University of Technology, and you can <a href=\"https://drive.google.com/file/d/1cuMtcToVMpraiQjwwxhOwrwelpDTa6QN/view\" target=\"_blank\" rel=\"noopener\">listen to its recording and surprising ending here</a>.</p>",
-      "obrazky": [],
+      "obrazky": [
+        {
+          "src": "assets/projekty/vytah/vytah-1.jpg",
+          "alt": "A mirror selfie in the elevator: me yawning, in a hoodie with a blanket over my shoulders."
+        }
+      ],
       "videa": [
         {
           "url": "https://drive.google.com/file/d/1altXPaXPnW1z6DAZLrxrSWsTQFdtr5lF/preview",
@@ -526,7 +591,12 @@ const projekty = {
       "nazev": "A Portrait with Regard to the Background",
       "specifikace": "Video portrait, admission assignment at the Faculty of Fine Arts, Brno University of Technology, 2021",
       "text": "<p>The assignment was clear: a portrait in any medium, with regard to the sitter's background/context. In Czech, the word for background, <em>pozadí</em>, also means a butt. I found it funny, so I decided to take it literally: for one whole day, I filmed my mum's behind. The video was made during COVID, when we were living at our country cottage. It is set to the song <em>Nejlíp je doma</em> (There Is No Place Like Home), which my mum, a musician, recorded in her youth with the band Progress Pokrok, and which fittingly reflects the period of nationwide lockdown.</p><p><a href=\"https://drive.google.com/file/d/1hQoPcR-IRayhtc0vQq8H_HBCatF0eonZ/view\" target=\"_blank\" rel=\"noopener\">You can watch the video portrait here</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/portret/portret-1.jpg",
+          "alt": "Close-up of a person from behind in grey leggings, with a cup of beer tucked into the waistband."
+        }
+      ]
     }
   ]
 };
