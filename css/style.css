@@ -1423,17 +1423,11 @@ a.cv2-pub-title:hover {
   margin-bottom: 28px;
 }
 
+/* Pevná výška rámu: při přepínání se mění jen obrázek, šipky a text pod ním stojí na místě */
 .projekt-hlavicka--obrazek-prvni .projekt-snimek {
   aspect-ratio: auto;
+  height: min(560px, 100vw);
   justify-content: center;
-}
-
-.projekt-hlavicka--obrazek-prvni .projekt-snimek img {
-  max-height: 560px;
-}
-
-.projekt-hlavicka--obrazek-prvni .projekt-snimek--video {
-  aspect-ratio: 16 / 10;
 }
 
 .projekt-text {
