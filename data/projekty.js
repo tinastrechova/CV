@@ -320,6 +320,38 @@ const projekty = {
         {
           "src": "assets/projekty/vytah/vytah-1.jpg",
           "alt": "Selfie v zrcadle výtahu: zívající já v mikině a s dekou přes ramena."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-2.jpg",
+          "alt": "Selfie v zrcadle výtahu se sousedem ve žluté mikině."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-3.jpg",
+          "alt": "Sedím v červeném světle na podlaze výtahu a píšu si do deníku, v popředí otevřená kniha."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-4.jpg",
+          "alt": "Výtah v noci potmě, svítí jen ukazatel patra."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-5.jpg",
+          "alt": "Selfie v zrcadle výtahu se sousedkou v černé péřové bundě."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-6.jpg",
+          "alt": "Selfie v zrcadle výtahu se sousedem v maskáčové bundě."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-7.jpg",
+          "alt": "Ve výtahu se zakusuji do řízku v housce."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-8.jpg",
+          "alt": "Selfie v zrcadle výtahu se sousedkou ve slunečních brýlích a stříbrné bundě."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-9.jpg",
+          "alt": "Selfie v zrcadle výtahu se sousedkou, která drží v náručí zrzavou kočku."
         }
       ],
       "videa": [
@@ -582,6 +614,38 @@ const projekty = {
         {
           "src": "assets/projekty/vytah/vytah-1.jpg",
           "alt": "A mirror selfie in the elevator: me yawning, in a hoodie with a blanket over my shoulders."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-2.jpg",
+          "alt": "A mirror selfie in the elevator with a neighbour in a yellow hoodie."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-3.jpg",
+          "alt": "Me sitting on the elevator floor in red light, writing in a notebook, an open book in the foreground."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-4.jpg",
+          "alt": "The elevator in the dark at night, with only the floor display lit."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-5.jpg",
+          "alt": "A mirror selfie in the elevator with a neighbour in a black puffer jacket."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-6.jpg",
+          "alt": "A mirror selfie in the elevator with a neighbour in a camouflage jacket."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-7.jpg",
+          "alt": "Me in the elevator biting into a schnitzel sandwich."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-8.jpg",
+          "alt": "A mirror selfie in the elevator with a neighbour in sunglasses and a silver jacket."
+        },
+        {
+          "src": "assets/projekty/vytah/vytah-9.jpg",
+          "alt": "A mirror selfie in the elevator with a neighbour holding a ginger cat."
         }
       ],
       "videa": [
