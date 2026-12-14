@@ -1493,28 +1493,71 @@ a.cv2-pub-title:hover {
 }
 
 .projekt-slider-sipka {
-  background: #fff;
+  background: none;
   color: #000;
-  border: 1px solid #000;
+  border: none;
   width: 44px;
   height: 44px;
-  font-size: 28px;
-  font-weight: 700;
+  padding: 0;
+  font-size: 34px;
+  font-weight: 400;
   line-height: 1;
   cursor: pointer;
   font-family: 'Open Sans', sans-serif;
 }
 
-.projekt-slider-sipka:hover {
-  background: #000;
-  color: #fff;
+.projekt-slider-sipka span {
+  display: inline-block;
+  transition: transform 0.15s ease;
 }
 
-.projekt-slider-stav {
-  margin: 0;
-  font-size: 14px;
-  min-width: 4em;
-  text-align: center;
+/* Jemné posunutí šipky ve směru při najetí, zmáčknutí při kliknutí */
+.projekt-slider-sipka--zpet:hover span { transform: translateX(-4px); }
+.projekt-slider-sipka--vpred:hover span { transform: translateX(4px); }
+.projekt-slider-sipka:active span { transform: scale(0.85); }
+
+.projekt-slider-tecky {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Kroužek: tlačítko má větší plochu pro prst, kroužek je uvnitř */
+.projekt-slider-tecka {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projekt-slider-tecka::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #000;
+  border-radius: 50%;
+  box-sizing: border-box;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.projekt-slider-tecka:hover::before {
+  transform: scale(1.25);
+}
+
+.projekt-slider-tecka[aria-current="true"]::before {
+  background: #000;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projekt-slider-sipka span,
+  .projekt-slider-tecka::before {
+    transition: none;
+  }
 }
 
 /* Státnicová karta: mezinadpisy a rozbalovací reflexe (jako v CV) */
@@ -1640,6 +1683,7 @@ a.cv2-pub-title:hover {
 .projekt-karta:focus-visible,
 .projekt-zpet:focus-visible,
 .projekt-slider-sipka:focus-visible,
+.projekt-slider-tecka:focus-visible,
 .projekt-rozbalovaci-tlacitko:focus-visible,
 .projekt-text a:focus-visible {
   outline: 2px solid #000;

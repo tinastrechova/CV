@@ -228,14 +228,27 @@
         const prev = el('button', 'projekt-slider-sipka');
         prev.type = 'button';
         prev.setAttribute('aria-label', t.predchozi);
+        prev.classList.add('projekt-slider-sipka--zpet');
         prev.innerHTML = '<span aria-hidden="true">‹</span>';
         const next = el('button', 'projekt-slider-sipka');
         next.type = 'button';
         next.setAttribute('aria-label', t.dalsi);
+        next.classList.add('projekt-slider-sipka--vpred');
         next.innerHTML = '<span aria-hidden="true">›</span>';
-        const stav = el('p', 'projekt-slider-stav');
+        // Pozice jako kroužky (prázdný = další snímek, plný = aktuální); kliknutím se přejde na snímek.
+        const tecky = el('div', 'projekt-slider-tecky');
+        const tlacitkaTecek = polozky.map((_, j) => {
+          const b = el('button', 'projekt-slider-tecka');
+          b.type = 'button';
+          b.setAttribute('aria-label', t.snimek(j + 1, polozky.length));
+          b.addEventListener('click', () => ukaz(j));
+          tecky.appendChild(b);
+          return b;
+        });
+        // Pro čtečky obrazovky se změna snímku dál oznamuje textem.
+        const stav = el('p', 'visually-hidden');
         stav.setAttribute('aria-live', 'polite');
-        ovladani.append(prev, stav, next);
+        ovladani.append(prev, tecky, next, stav);
         region.appendChild(ovladani);
 
         function ukaz(i) {
@@ -244,6 +257,10 @@
             s.hidden = j !== aktualni;
             const iframe = s.querySelector('iframe');
             if (iframe && j === aktualni && !iframe.src) iframe.src = iframe.dataset.src;
+          });
+          tlacitkaTecek.forEach((b, j) => {
+            if (j === aktualni) b.setAttribute('aria-current', 'true');
+            else b.removeAttribute('aria-current');
           });
           stav.textContent = t.snimek(aktualni + 1, polozky.length);
         }
