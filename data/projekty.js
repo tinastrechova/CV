@@ -231,6 +231,22 @@ const projekty = {
         {
           "src": "assets/projekty/worship-nature/worship-nature-1.jpg",
           "alt": "Koláž: květiny, hmyz, houby a hory na černém pozadí, dole lidé v tričkách Worship Nature."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-2.jpg",
+          "alt": "Pohled zezadu na člověka s krátkými vlasy, na zádech trička je malé logo Worship Nature."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-3.jpg",
+          "alt": "Žena s rukama za hlavou v tričku s velkou koláží: postava s květinami ve vlasech obklopená zvířaty, vodou a horami."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-4.jpg",
+          "alt": "Dvě kamarádky v tričkách Worship Nature se smějí u stolního fotbálku pod vánočním stromkem."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-5.jpg",
+          "alt": "Dvě kamarádky v tričkách Worship Nature v objetí, jedna posílá pusu, na zádech druhé je velká koláž."
         }
       ]
     },
@@ -330,7 +346,8 @@ const projekty = {
       "videa": [
         {
           "url": "https://www.youtube-nocookie.com/embed/0EOktleb3NA",
-          "titulek": "Video z Nepálu"
+          "titulek": "Video z kláštera",
+          "zaObrazkem": 5
         }
       ]
     },
@@ -608,6 +625,22 @@ const projekty = {
         {
           "src": "assets/projekty/worship-nature/worship-nature-1.jpg",
           "alt": "Collage: flowers, insects, mushrooms and mountains on a black background, with people wearing Worship Nature T-shirts at the bottom."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-2.jpg",
+          "alt": "A person with short hair seen from behind, with the small Worship Nature logo on the back of the T-shirt."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-3.jpg",
+          "alt": "A woman with her hands behind her head wearing a T-shirt with a large collage: a figure with flowers in her hair surrounded by animals, water and mountains."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-4.jpg",
+          "alt": "Two friends in Worship Nature T-shirts laughing over a table football game under a Christmas tree."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-5.jpg",
+          "alt": "Two friends in Worship Nature T-shirts hugging, one blowing a kiss, the other showing the large collage on her back."
         }
       ]
     },
@@ -707,7 +740,8 @@ const projekty = {
       "videa": [
         {
           "url": "https://www.youtube-nocookie.com/embed/0EOktleb3NA",
-          "titulek": "Video from Nepal"
+          "titulek": "Video from the monastery",
+          "zaObrazkem": 5
         }
       ]
     },
