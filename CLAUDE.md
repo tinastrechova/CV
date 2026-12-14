@@ -16,10 +16,12 @@ Interaktivní inkluzivní životopis. Majitelka webu je designérka, ne program�
 * `index.html` — hlavní stránka s časovou osou milníků
 * `cv.html` — CV (rozbalovací sekce)
 * `contacts.html` — kontakty
+* `projekty.html` — přehled projektů (filtry štítků, mřížka karet), `projekt.html?id=…` — detail projektu
 * `css/style.css` — všechny styly
 * `js/main.js` — veškerá logika (jazyk, menu, osa, audio, renderování CV)
 * `data/milniky.js` — 19 milníků, objekt `milniky = { cz: [...], en: [...] }`
 * `data/cv.js` — data CV, objekt `cvData = { cz: {...}, en: {...} }`
+* `data/projekty.js` — projekty, objekt `projekty = { cz: [...], en: [...] }`; logika v `js/projekty.js`
 * `assets/` — podpis.jpg, osa.jpg, hlava_1.png, hlava_2.png, stars.png, Sound.svg, Home.svg, Logo.png (favicon), portret.jpg, `grafiky/` (grafiky milníků), `audio/cz/` a `audio/aj/` (nahrávky .m4a)
 
 ## Design
@@ -49,6 +51,12 @@ Interaktivní inkluzivní životopis. Majitelka webu je designérka, ne program�
 * Kategorie 2: Jazyky, Nástroje, Kompetence (statické), Reference a Publikace (rozbalovací). Reference mají krátký popisek kurzívou a e-mail zarovnaný vpravo.
 * Velký nadpis „CV“ je mimo `<main id="cv">`, protože `renderCV()` obsah `#cv` přepisuje.
 
+## Projekty
+
+* Pořadí v `data/projekty.js` = pořadí karet (nejnovější nahoře). Štítky se filtrují tak, že projekt musí mít aspoň jeden z vybraných.
+* Obrázky: `assets/projekty/<id>/<id>-1.jpg` (náhled), `-2.jpg`… (slider), v datech `obrazky: [{ src, alt }]`. Prázdné pole = zástupný obrázek s hvězdami. Videa (`videa: [{ url, titulek }]`, Drive odkaz `/preview`) jsou ve slideru za obrázky.
+* Státnicová karta `cesta-magistrem` je jen česky, bez štítků, připnutá nad filtry a v EN se nezobrazuje. Po státnicích ji smazat z dat a z `PINNED_ID` v `js/projekty.js`.
+
 ## Responzivita
 
 * Mobil: `max-width: 480px`, tablet: `481px–1024px`, desktop: `min-width: 1025px`.
@@ -70,4 +78,4 @@ Ovládání klávesnicí, viditelné focus styly, skip link (jen při Tab), skry
 ## Rozpracované / plánované
 
 * Zvážit `<figure>` a `<figcaption>` u grafik milníků.
-* Nové: aktualizace obsahu a sekce Portfolio (zatím nenavržená).
+* Sekce Projekty: doplnit fotky; Corinth přidat, až bude hotový.
