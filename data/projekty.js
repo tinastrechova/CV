@@ -123,6 +123,114 @@ const projekty = {
         {
           "src": "assets/projekty/dobrobrno/dobrobrno-1.jpg",
           "alt": "Grafika DobroTechno: černobílé plakáty s nápisy DobroTechno, Ahoj a Workshop."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-2.jpg",
+          "alt": "Zahrada plná lidí, stolků a stánků pod vysokými stromy."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-3.jpg",
+          "alt": "Lidé u stolku se zarámovanými obrázky ve stínu stromů."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-4.jpg",
+          "alt": "Dva lidé se usmívají u stánku Ratolesti Brno v zahradě."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-5.jpg",
+          "alt": "U stolku na chodníku si lidé něco předávají."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-6.jpg",
+          "alt": "Stojan s pohledy a zinami u plotu."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-7.jpg",
+          "alt": "Stůl plný zinů a tisků, za ním stojí člověk ve slunečních brýlích."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-8.jpg",
+          "alt": "Dva lidé sedí u stolu s ponožkami a brožurami, na stole visí plakát Místní – locals for locals."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-9.jpg",
+          "alt": "Lidé sedí v kroužku na zemi a píšou na psacích strojích."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-10.jpg",
+          "alt": "Krabice s nápisem QR a ozdobené plastové dózičky s třpytivými lepidly a fixami."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-11.jpg",
+          "alt": "Rozházené koláže na průsvitném papíře, mezi nimi samolepky s červeným logem."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-12.jpg",
+          "alt": "Barevné plakáty programu zavěšené na šňůrách na černé stěně."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-13.jpg",
+          "alt": "Člověk si před obličej drží ceduli s nápisem Translation / Překlad."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-14.jpg",
+          "alt": "Diskuze v zahradě: řečníci sedí před zdí, publikum na židlích."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-15.jpg",
+          "alt": "Tři řečníci na pódiu před promítacím plátnem, jeden mluví do mikrofonu, v popředí publikum."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-16.jpg",
+          "alt": "Moderátor s mikrofonem pod plátnem s fotkou a jménem Natálie Vencovská."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-17.jpg",
+          "alt": "Workshop v černém sále, lidé sedí v kruhu na židlích."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-18.jpg",
+          "alt": "Workshop ve studiu: lidé stojí kolem papírů na zemi, mezi nimi člověk na vozíku."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-19.jpg",
+          "alt": "Pohybový workshop, lidé se drží za ruce v řadě."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-20.jpg",
+          "alt": "Lidé v černém sále se protahují s rukama nad hlavou."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-21.jpg",
+          "alt": "Usměvavá žena na lavičce před velkými malovanými maskami hlav."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-22.jpg",
+          "alt": "Člověk na vozíku zezadu před plakáty Happy thoughts make happy life, vedle visí vyšitá Stížnost na oddělení spokojenosti."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-23.jpg",
+          "alt": "Performance v červeném světle: lidé, z nichž jeden na vozíku, se natahují k polonahému performerovi za průsvitnou fólií."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-24.jpg",
+          "alt": "Performer v nafukovacím kostýmu penisu s rozpaženýma rukama na tmavé scéně, za ním siluety portrétů."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-25.jpg",
+          "alt": "Kapela s houslemi, kytarami, kontrabasem, saxofonem a zpěvačkou hraje v zahradě."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-26.jpg",
+          "alt": "Večerní zahrada na dlouhé expozici: rozmazaní lidé u stolků a stříbrná živá socha."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-27.jpg",
+          "alt": "Zahrada za soumraku osvětlená řetězy žárovek."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-28.jpg",
+          "alt": "Usměvavý DJ v klobouku s ušima a leopardím tričku za mixážním pultem."
         }
       ]
     },
@@ -529,6 +637,114 @@ const projekty = {
         {
           "src": "assets/projekty/dobrobrno/dobrobrno-1.jpg",
           "alt": "DobroTechno graphics: black-and-white posters reading DobroTechno, Ahoj and Workshop."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-2.jpg",
+          "alt": "A garden full of people, tables and stalls under tall trees."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-3.jpg",
+          "alt": "People at a table with framed pictures in the shade of trees."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-4.jpg",
+          "alt": "Two people smiling at the Ratolest Brno stall in the garden."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-5.jpg",
+          "alt": "People handing something over at a table on the pavement."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-6.jpg",
+          "alt": "A stand with postcards and zines by a fence."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-7.jpg",
+          "alt": "A table full of zines and prints with a person in sunglasses behind it."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-8.jpg",
+          "alt": "Two people sitting at a table with socks and booklets, with a poster reading Místní – locals for locals."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-9.jpg",
+          "alt": "People sitting in a circle on the ground typing on typewriters."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-10.jpg",
+          "alt": "A box labelled QR and decorated plastic containers with glitter glue and markers."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-11.jpg",
+          "alt": "Collages on translucent paper scattered across a table, with stickers bearing a red logo."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-12.jpg",
+          "alt": "Colourful programme posters hanging on strings on a black wall."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-13.jpg",
+          "alt": "A person holding a sign reading Translation / Překlad in front of their face."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-14.jpg",
+          "alt": "A discussion in the garden: speakers seated by a wall, the audience on chairs."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-15.jpg",
+          "alt": "Three speakers on stage in front of a projection screen, one talking into a microphone, the audience in the foreground."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-16.jpg",
+          "alt": "A host with a microphone below a screen showing a photo and the name Natálie Vencovská."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-17.jpg",
+          "alt": "A workshop in a black hall, people sitting on chairs in a circle."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-18.jpg",
+          "alt": "A workshop in a studio: people standing around papers on the floor, among them a wheelchair user."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-19.jpg",
+          "alt": "A movement workshop, people holding hands in a line."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-20.jpg",
+          "alt": "People stretching with their arms above their heads in a black hall."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-21.jpg",
+          "alt": "A smiling woman on a bench in front of large painted head masks."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-22.jpg",
+          "alt": "A wheelchair user seen from behind facing posters reading Happy thoughts make happy life, next to an embroidered Complaint to the department of contentment."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-23.jpg",
+          "alt": "A performance in red light: people, one in a wheelchair, reaching towards a half-naked performer behind translucent film."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-24.jpg",
+          "alt": "A performer in an inflatable penis costume with arms spread on a dark stage, silhouette portraits behind."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-25.jpg",
+          "alt": "A band with violin, guitars, double bass, saxophone and a singer playing in the garden."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-26.jpg",
+          "alt": "The evening garden in a long exposure: blurred people at tables and a silver living statue."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-27.jpg",
+          "alt": "The garden at dusk lit by strings of light bulbs."
+        },
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-28.jpg",
+          "alt": "A smiling DJ in a hat with ears and a leopard-print top behind the decks."
         }
       ]
     },
