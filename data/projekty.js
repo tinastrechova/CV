@@ -339,7 +339,7 @@ const projekty = {
       "obrazky": [
         {
           "src": "assets/projekty/portret/portret-1.jpg",
-          "alt": "Detail zadní části postavy v šedých legínách, za pasem zastrčený kelímek s pivem."
+          "alt": "Pozadí mé maminky v šedých legínách, za pasem zastrčený kelímek s pivem."
         }
       ]
     }
@@ -594,7 +594,7 @@ const projekty = {
       "obrazky": [
         {
           "src": "assets/projekty/portret/portret-1.jpg",
-          "alt": "Close-up of a person from behind in grey leggings, with a cup of beer tucked into the waistband."
+          "alt": "My mum’s behind in grey leggings, with a cup of beer tucked into the waistband."
         }
       ]
     }
