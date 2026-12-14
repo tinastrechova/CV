@@ -1453,6 +1453,13 @@ a.cv2-pub-title:hover {
   margin: 0 0 32px 0;
 }
 
+/* Vodorovný tah prstem přepíná snímky, svislý dál posouvá stránku */
+.projekt-slider-okno {
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
 .projekt-snimek {
   aspect-ratio: 16 / 10;
   display: flex;

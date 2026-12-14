@@ -291,18 +291,22 @@
         }
         window.addEventListener('resize', posunTecky);
 
-        // Swipe prstem (mobil a tablet): vodorovný tah o víc než 40 px přepne snímek.
-        let dotykX = null, dotykY = null;
-        okno.addEventListener('touchstart', e => {
-          dotykX = e.touches[0].clientX; dotykY = e.touches[0].clientY;
-        }, { passive: true });
-        okno.addEventListener('touchend', e => {
-          if (dotykX === null) return;
-          const dx = e.changedTouches[0].clientX - dotykX;
-          const dy = e.changedTouches[0].clientY - dotykY;
-          dotykX = null;
+        // Swipe prstem nebo perem na jakékoli dotykové obrazovce (mobil, tablet, dotykový notebook).
+        // Pointer události fungují všude stejně; svislé posouvání stránky zůstává prohlížeči (touch-action v CSS).
+        let tahX = null, tahY = null, tahId = null;
+        okno.addEventListener('pointerdown', e => {
+          if (e.pointerType === 'mouse') return;
+          tahX = e.clientX; tahY = e.clientY; tahId = e.pointerId;
+        });
+        const konecTahu = e => {
+          if (tahId === null || e.pointerId !== tahId) return;
+          const dx = e.clientX - tahX, dy = e.clientY - tahY;
+          tahId = null;
           if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) ukaz(aktualni + (dx < 0 ? 1 : -1));
-        }, { passive: true });
+        };
+        okno.addEventListener('pointerup', konecTahu);
+        okno.addEventListener('pointercancel', () => { tahId = null; });
+        okno.querySelectorAll('img').forEach(img => { img.draggable = false; });
 
         prev.addEventListener('click', () => ukaz(aktualni - 1));
         next.addEventListener('click', () => ukaz(aktualni + 1));
