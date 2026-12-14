@@ -328,20 +328,25 @@
       const jeCesky = !projekty[lang].some(p => p.id === projekt.id) || lang === 'cz';
       obsah.lang = jeCesky ? 'cs' : 'en';
 
-      obsah.appendChild(el('h1', 'projekt-nazev', projekt.nazev));
-      obsah.appendChild(el('p', 'projekt-spec', projekt.specifikace));
+      // Hlavička: úvod (název, specifikace, role, štítky) a slider. U běžných projektů je obrázek
+      // vizuálně první (CSS order), v kódu zůstává nadpis první kvůli čtečkám obrazovky.
+      const hlavicka = el('div', 'projekt-hlavicka' + (projekt.id === PINNED_ID ? '' : ' projekt-hlavicka--obrazek-prvni'));
+      const uvod = el('div', 'projekt-uvod');
+      uvod.appendChild(el('h1', 'projekt-nazev', projekt.nazev));
+      uvod.appendChild(el('p', 'projekt-spec', projekt.specifikace));
       if (projekt.role) {
         const role = el('p', 'projekt-role');
         role.appendChild(el('strong', '', t.role + ': '));
         role.appendChild(document.createTextNode(projekt.role));
-        obsah.appendChild(role);
+        uvod.appendChild(role);
       }
       if (projekt.stitky.length) {
         const s = seznamStitku(projekt.stitky, 'projekt-stitky');
         s.setAttribute('aria-label', t.stitky);
-        obsah.appendChild(s);
+        uvod.appendChild(s);
       }
-      obsah.appendChild(slider(projekt, lang));
+      hlavicka.append(uvod, slider(projekt, lang));
+      obsah.appendChild(hlavicka);
 
       if (projekt.text) {
         const text = el('div', 'projekt-text');

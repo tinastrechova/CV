@@ -1407,8 +1407,37 @@ a.cv2-pub-title:hover {
   margin: 0 0 12px 0;
 }
 
-#projekt-obsah > .projekt-stitky {
+/* Hlavička detailu: úvod + slider */
+.projekt-hlavicka {
+  display: flex;
+  flex-direction: column;
+}
+
+.projekt-uvod > .projekt-stitky {
   margin-bottom: 28px;
+}
+
+/* Běžné projekty: obrázek nad nadpisem, zarovnaný vlevo s textem */
+.projekt-hlavicka--obrazek-prvni .projekt-slider {
+  order: -1;
+  margin-bottom: 28px;
+}
+
+.projekt-hlavicka--obrazek-prvni .projekt-snimek {
+  aspect-ratio: auto;
+  justify-content: flex-start;
+}
+
+.projekt-hlavicka--obrazek-prvni .projekt-snimek img {
+  max-height: 560px;
+}
+
+.projekt-hlavicka--obrazek-prvni .projekt-snimek--video {
+  aspect-ratio: 16 / 10;
+}
+
+.projekt-hlavicka--obrazek-prvni .projekt-slider-ovladani {
+  justify-content: flex-start;
 }
 
 .projekt-text {
