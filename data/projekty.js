@@ -413,7 +413,7 @@ const projekty = {
         },
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-9.jpg",
-          "alt": "Žena v červeném sárí nanáší tiku."
+          "alt": "Žena v červeném sárí mi na Dashain dává na čelo tiku, vedle sedí dívky."
         },
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-10.jpg",
@@ -904,7 +904,7 @@ const projekty = {
         },
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-9.jpg",
-          "alt": "A woman in a red sari applying tika."
+          "alt": "A woman in a red sari putting tika on my forehead during Dashain, with girls sitting beside us."
         },
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-10.jpg",
