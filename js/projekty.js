@@ -17,7 +17,9 @@
       predchozi: 'Předchozí obrázek',
       dalsi: 'Další obrázek',
       snimek: (i, n) => `${i} z ${n}`,
-      nenalezeno: 'Projekt nebyl nalezen.'
+      nenalezeno: 'Projekt nebyl nalezen.',
+      dalsiProjekty: 'Další projekty',
+      zpet: '‹ Zpět na projekty'
     },
     en: {
       vse: 'All',
@@ -29,7 +31,9 @@
       predchozi: 'Previous image',
       dalsi: 'Next image',
       snimek: (i, n) => `${i} of ${n}`,
-      nenalezeno: 'Project not found.'
+      nenalezeno: 'Project not found.',
+      dalsiProjekty: 'More projects',
+      zpet: '‹ Back to projects'
     }
   };
 
@@ -72,6 +76,18 @@
     const ul = el('ul', cls);
     stitky.forEach(s => ul.appendChild(el('li', 'projekt-stitek', s)));
     return ul;
+  }
+
+  function karta(projekt, pinned, nadpis) {
+    const a = el('a', 'projekt-karta' + (pinned ? ' projekt-karta--pinned' : ''));
+    a.href = 'projekt.html?id=' + encodeURIComponent(projekt.id);
+    a.appendChild(nahledovyObrazek(projekt));
+    const txt = el('div', 'projekt-karta-text');
+    txt.appendChild(el(nadpis || 'h2', 'projekt-karta-nazev', projekt.nazev));
+    txt.appendChild(el('p', 'projekt-karta-spec', projekt.specifikace));
+    if (projekt.stitky.length) txt.appendChild(seznamStitku(projekt.stitky, 'projekt-stitky'));
+    a.appendChild(txt);
+    return a;
   }
 
   // ══════════ Přehled projektů ══════════
@@ -120,18 +136,6 @@
         b.setAttribute('aria-pressed', String(vybrane.has(Number(b.dataset.index))));
       });
       renderMrizka(lang);
-    }
-
-    function karta(projekt, pinned) {
-      const a = el('a', 'projekt-karta' + (pinned ? ' projekt-karta--pinned' : ''));
-      a.href = 'projekt.html?id=' + encodeURIComponent(projekt.id);
-      a.appendChild(nahledovyObrazek(projekt));
-      const txt = el('div', 'projekt-karta-text');
-      txt.appendChild(el('h2', 'projekt-karta-nazev', projekt.nazev));
-      txt.appendChild(el('p', 'projekt-karta-spec', projekt.specifikace));
-      if (projekt.stitky.length) txt.appendChild(seznamStitku(projekt.stitky, 'projekt-stitky'));
-      a.appendChild(txt);
-      return a;
     }
 
     function renderMrizka(lang) {
@@ -287,6 +291,30 @@
       return ul;
     }
 
+    // Pod textem: tři další projekty v pořadí z přehledu (po posledním se pokračuje od začátku) a odkaz zpět.
+    function dalsiProjekty(projekt, lang) {
+      const t = UI[lang];
+      const sekce = el('section', 'projekt-dalsi');
+      sekce.lang = lang === 'cz' ? 'cs' : 'en';
+      const h = el('h2', 'projekt-dalsi-nadpis', t.dalsiProjekty);
+      h.id = 'projekt-dalsi-nadpis';
+      sekce.setAttribute('aria-labelledby', h.id);
+      sekce.appendChild(h);
+      const seznam = projekty[lang].filter(p => p.id !== PINNED_ID);
+      const start = seznam.findIndex(p => p.id === projekt.id) + 1; // u státnicové karty je -1 + 1 = 0
+      const ul = el('ul', 'projekty-mrizka projekt-dalsi-mrizka');
+      for (let i = 0; i < Math.min(3, seznam.length - (start > 0 ? 1 : 0)); i++) {
+        const li = el('li', 'projekty-mrizka-polozka');
+        li.appendChild(karta(seznam[(start + i) % seznam.length], false, 'h3'));
+        ul.appendChild(li);
+      }
+      sekce.appendChild(ul);
+      const zpet = el('a', 'projekt-zpet projekt-zpet--dole', t.zpet);
+      zpet.href = 'projekty.html';
+      sekce.appendChild(zpet);
+      return sekce;
+    }
+
     function renderDetail(lang) {
       const t = UI[lang];
       const projekt = id ? najdiProjekt(id, lang) : null;
@@ -330,6 +358,7 @@
         if (sekce.rozbalovaci && sekce.rozbalovaci.length) obsah.appendChild(rozbalovaci(sekce.rozbalovaci));
       });
 
+      obsah.appendChild(dalsiProjekty(projekt, lang));
       document.title = projekt.nazev + ' — MarTina Střechová';
     }
 

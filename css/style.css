@@ -1421,9 +1421,7 @@ a.cv2-pub-title:hover {
 }
 
 .projekt-text a {
-  color: #000;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  text-underline-offset: 3px; /* barva odkazů jako na hlavní stránce (modrá) */
 }
 
 .projekt-text ul {
@@ -1552,6 +1550,66 @@ a.cv2-pub-title:hover {
   padding: 0 0 12px 26px;
 }
 
+/* Další projekty pod textem */
+.projekt-dalsi {
+  margin-top: 56px;
+  border-top: 2px solid #000;
+  padding-top: 24px;
+}
+
+.projekt-dalsi-nadpis {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 24px 0;
+}
+
+.projekt-dalsi-mrizka {
+  gap: 32px 24px;
+}
+
+.projekt-dalsi .projekt-karta-nazev {
+  font-size: 17px;
+}
+
+.projekt-zpet--dole {
+  margin: 40px 0 0 0;
+}
+
+/* Na přehledu je spodní hvězda (stejný prvek jako v CV) ukotvená k dolnímu okraji stránky,
+   pod poslední řadou karet, aby je nepřekrývala. Na tabletu a mobilu je skrytá jako v CV. */
+@media (min-width: 1025px) {
+  #projekty {
+    padding-bottom: 200px;
+  }
+  #projekty ~ #cv-stars-left {
+    top: auto;
+    bottom: 10px;
+  }
+}
+
+/* Desktop: „Zpět na projekty“ předsazené vlevo od textu a při čtení zůstává na místě */
+@media (min-width: 1025px) {
+  #projekt-detail {
+    max-width: none;
+    display: grid;
+    grid-template-columns: 180px minmax(0, 760px) 180px;
+    justify-content: center;
+    column-gap: 40px;
+  }
+  #projekt-detail > .projekt-zpet {
+    grid-column: 1;
+    align-self: start;
+    position: sticky;
+    top: 135px;
+    margin-top: 14px;
+    text-align: right;
+    justify-self: end;
+  }
+  #projekt-obsah {
+    grid-column: 2;
+  }
+}
+
 /* Focus styly */
 .projekt-filtr:focus-visible,
 .projekt-karta:focus-visible,
@@ -1567,6 +1625,9 @@ a.cv2-pub-title:hover {
 @media (min-width: 481px) and (max-width: 1024px) {
   .projekty-mrizka {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .projekt-dalsi-mrizka .projekty-mrizka-polozka:nth-child(3) {
+    display: none;
   }
   #projekty-title {
     font-size: 90px;
@@ -1606,5 +1667,8 @@ a.cv2-pub-title:hover {
   }
   .projekt-rozbalovaci-telo {
     padding-left: 0;
+  }
+  .projekt-dalsi-mrizka .projekty-mrizka-polozka:nth-child(3) {
+    display: none;
   }
 }
