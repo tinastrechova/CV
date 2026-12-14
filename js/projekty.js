@@ -187,7 +187,12 @@
       const t = UI[lang];
       const polozky = [];
       (projekt.obrazky || []).forEach(o => polozky.push({ typ: 'obrazek', src: o.src, alt: o.alt }));
-      (projekt.videa || []).forEach(v => polozky.push({ typ: 'video', url: v.url, titulek: v.titulek }));
+      // Video jde na konec, nebo za N-tý obrázek, když má v datech „zaObrazkem: N“.
+      (projekt.videa || []).slice().reverse().forEach(v => {
+        const polozka = { typ: 'video', url: v.url, titulek: v.titulek };
+        if (v.zaObrazkem) polozky.splice(v.zaObrazkem, 0, polozka);
+      });
+      (projekt.videa || []).filter(v => !v.zaObrazkem).forEach(v => polozky.push({ typ: 'video', url: v.url, titulek: v.titulek }));
       if (polozky.length === 0) polozky.push({ typ: 'zastupny' });
 
       const region = el('section', 'projekt-slider');

@@ -357,7 +357,8 @@ const projekty = {
       "videa": [
         {
           "url": "https://www.youtube-nocookie.com/embed/dK1204Hdg-E",
-          "titulek": "Video z výtahu"
+          "titulek": "Video z výtahu",
+          "zaObrazkem": 1
         },
         {
           "url": "https://www.youtube-nocookie.com/embed/Cdwwy-67z3M",
@@ -655,7 +656,8 @@ const projekty = {
       "videa": [
         {
           "url": "https://www.youtube-nocookie.com/embed/dK1204Hdg-E",
-          "titulek": "Video from the elevator"
+          "titulek": "Video from the elevator",
+          "zaObrazkem": 1
         },
         {
           "url": "https://www.youtube-nocookie.com/embed/Cdwwy-67z3M",
