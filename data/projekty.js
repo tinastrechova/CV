@@ -342,6 +342,12 @@ const projekty = {
           "src": "assets/projekty/portret/portret-1.jpg",
           "alt": "Pozadí mé maminky v šedých legínách, za pasem zastrčený kelímek s pivem."
         }
+      ],
+      "videa": [
+        {
+          "url": "https://www.youtube-nocookie.com/embed/zgpaOnLpdv8",
+          "titulek": "Videoportrét s ohledem na pozadí"
+        }
       ]
     }
   ],
@@ -597,6 +603,12 @@ const projekty = {
         {
           "src": "assets/projekty/portret/portret-1.jpg",
           "alt": "My mum’s behind in grey leggings, with a cup of beer tucked into the waistband."
+        }
+      ],
+      "videa": [
+        {
+          "url": "https://www.youtube-nocookie.com/embed/zgpaOnLpdv8",
+          "titulek": "Video portrait with regard to the background"
         }
       ]
     }

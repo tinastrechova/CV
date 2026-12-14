@@ -209,7 +209,7 @@
           const iframe = document.createElement('iframe');
           iframe.dataset.src = p.url; // načte se až při zobrazení
           iframe.title = p.titulek;
-          iframe.allow = 'autoplay; fullscreen';
+          iframe.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
           iframe.setAttribute('allowfullscreen', '');
           s.appendChild(iframe);
           s.classList.add('projekt-snimek--video');
