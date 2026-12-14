@@ -83,7 +83,12 @@ const projekty = {
           ]
         }
       ],
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/cesta-magistrem/cesta-magistrem-1.jpg",
+          "alt": "Koláž: absolventky v talárech před stěnou barevných lístečků s poznámkami ze studia."
+        }
+      ]
     },
     {
       "id": "doucko-na-pavlaci",
@@ -96,7 +101,12 @@ const projekty = {
       "specifikace": "Dobrovolnické doučování dětí na brněnských ubytovnách, 2026–dosud",
       "role": "Iniciátorka a koordinátorka",
       "text": "<p>Doučko na Pavlači je dobrovolnický program, který reaguje na strukturální segregaci romských dětí v českém vzdělávacím systému. Vznikl nejen z mé zkušenosti z výzkumu <a href=\"projekt.html?id=aspbelong-lina\">ASPbelong Lina</a>, kde jsem na segregovaných školách zblízka viděla, jak nerovné startovní podmínky děti mají. Navštívila jsem také debaty s romskými maminkami o segregaci ve školství a poslouchala jejich potřeby z první ruky. Na debatách jsem se zároveň dozvěděla, kolik nesympatií vůči Romům panuje mezi pedagogy i vysokoškoláky. Jak přiložit ruku k dílu, mi pak přišlo jasné.</p><p>Cílem projektu je podpořit každodenní vzdělávací potřeby konkrétních dětí a rodin, přispět k budování mostů mezi romskou menšinou a majoritní společností a zároveň podpořit širší snahy o desegregaci školství v městské části Brno-sever. Projekt se snaží alespoň v malém měřítku vyvažovat vrozené sociální nerovnosti, které zásadně ovlivňují, jaké životní cesty se lidem otevírají a které jim zůstávají uzavřené.</p><p>Vysokoškolští dobrovolníci a dobrovolnice chodí za dětmi přímo na ubytovny a jednou týdně je doučují v režimu jeden na jednoho. V prvním kole vzniklo osm dvojic a každý semestr přibývají další tři až čtyři, podle toho, kolik dovolí kapacity sociálních pracovníků. Ne všechny dvojice vydrží dlouhodobě, ale některé přetrvávají a program má velmi dobrý ohlas jak mezi sociálními pracovníky a dobrovolníky, tak i mezi klienty.</p><p>Program jsem navrhla a koordinuji ho: hledám dobrovolníky a domlouvám spolupráci s NK Pavlač, jejíž terénní sociální pracovníci vybírají rodiny a zajišťují zaškolení. Doučování samo segregaci nevyřeší. Je to ale konkrétní zásah, který propojuje komunity, dává dětem čas a pozornost a nám dobrovolníkům ukazuje komplexitu obchodu s chudobou tváří v tvář.</p><p>Chceš se zapojit? Víc informací a přihlášku najdeš na webu <a href=\"https://sites.google.com/view/douckonapavlaci/\" target=\"_blank\" rel=\"noopener\">Doučka na Pavlači</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/doucko-na-pavlaci/doucko-na-pavlaci-1.jpg",
+          "alt": "Koláž: dívka před pavlačí brněnské ubytovny, obtočená modrým hadem, kolem ručně psané červené nápisy."
+        }
+      ]
     },
     {
       "id": "dobrobrno",
@@ -109,7 +119,12 @@ const projekty = {
       "specifikace": "Jednodenní benefiční komunitní festival, 2026",
       "role": "Iniciátorka a koordinátorka",
       "text": "<p>DobroBrno byl jednodenní komunitní festival, který 3. října 2026 v brněnském Co.Labs otevřel dveře mezi brněnskými komunitami. Hlavním cílem nebyla samotná benefice, ale propojit lidi napříč komunitami a motivovat je k dalšímu dobrodělání. Hlas dostaly hlavně komunity, které se ocitají spíš na okraji společnosti: queer lidé, romská menšina, lidé s hendikepem a expati a migranti. Výtěžek bezmála 32 000 Kč putoval lokálním neziskovkám Místní Místním a <a href=\"projekt.html?id=doucko-na-pavlaci\">NK Pavlač</a>.</p><p>Denní program kombinoval workshopy, divadlo, debaty a společné tvoření. Část z něj se věnovala identitě a hendikepu: Q-hub vedl workshop o tom, proč na rozmanitosti ve společnosti záleží, Divadlo Zemětřes z Kociánky zahrálo představení o tom, jak se lidé s hendikepem orientují ve zmatečném světě romantických vztahů, a performance nabídla nahlédnutí do každodenního života s hendikepem. Další část se obrátila k městu samotnému. Projekce s debatou otevřela téma bytové krize v Brně, která nejvíc dopadá na Romy, Alarm živě natáčel podcast Moshpit a panelová diskuse How to live as a foreigner in Brno dala slovo těm, kdo sem přišli odjinud. Předvolební Guláš pak účastníkům pomohl rozhodnout se informovaně v komunálních volbách, které se konaly hned o týden později. Aby lidé jen neposlouchali, ale opravdu se propojili, učil Balíček komunitní zodpovědnosti, jak v kolektivech pracovat s konfliktem, a u spousty tvořivých workshopů se dávali dohromady i úplně cizí lidé. Večer se festival přehoupl v benefiční techno akci.</p><p>Prostor jsme navrhli tak, aby byl opravdu pro všechny: nechybělo hlídání dětí, asistence ani awareness a harm reduction tým. Důležitou součástí byla komunitní nástěnka. Přehledně na ní visely dobrovolnické pozice v Brně, ale především byl na nástěnce prostor vypsat vlastní nápady na komunitní a sociální projekty a najít si k jejich realizaci DobroDruhy.</p><p>Festival nestavěl na pevném ustáleném týmu, ale na dehierarchizovaném aktivismu. Komunita se tvořila za pochodu: lidé se přidávali i odcházeli a mnozí jsme se teprve poznávali. Mým úkolem bylo navrhnout sociální architekturu, která takové proměnlivé společenství udrží pohromadě a dá každému prostor uplatnit svůj talent. Měla jsem na starosti hlavní koordinaci a produkci, ale mé odpovědnosti se nakonec rozrostly téměř do všech koutů organizace, od fundraisingu po technické zajištění. Bez všech těch, ať už malých, či velkých zapojení ostatních by se však festival nikdy neuskutečnil.</p><p>DobroBrno pro mě zatím bylo nejkomplexnějším designérským úkolem. Ukázalo mi, že design nemusí končit u rozhraní nebo produktu a že stejně dobře se dá navrhovat i prostor, kde se lidé učí DobroDružení a vzájemné podpoře. První ročník se povedl, ale ukázal nám i spoustu prostoru pro zlepšení. Jestli se festival bude konat znovu, je zatím nejisté, ale nemalá komunita organizátorstva se schází i nadále, rodí se v ní nápady na menší komunitní projekty a spojuje ji chuť dál společně tvořit.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-1.jpg",
+          "alt": "Grafika DobroTechno: černobílé plakáty s nápisy DobroTechno, Ahoj a Workshop."
+        }
+      ]
     },
     {
       "id": "socialni-site-pro-mlade",
@@ -149,7 +164,12 @@ const projekty = {
       "specifikace": "UX výzkum hlasového AI asistenta ve výuce s interaktivními 3D modely, 2025–2026",
       "role": "Výzkumnice: design a vedení výzkumu, analýza",
       "text": "<p>Otočit buňkou, přiblížit sluneční soustavu nebo prozkoumat kostru psa. Interaktivní 3D modely dělají výuku živější, pro studenty se zrakovým, pohybovým nebo kognitivním znevýhodněním ale často zůstávají nedostupné. V projektu <a href=\"https://www.muni.cz/vyzkum/projekty/74851\" target=\"_blank\" rel=\"noopener\">TWIST</a> proto Katedra informačních studií a knihovnictví FF MU se společností Lifeliqe vyvíjela hlasovou asistentku Cori pro aplikaci <a href=\"https://www.corinth3d.com/cs\" target=\"_blank\" rel=\"noopener\">Corinth</a>. Díky ní mohou studenti modely ovládat hlasem a ptát se na informace o nich.</p><p>Na straně univerzity jsem navrhla výzkum a vedla tým facilitátorů i samotné uživatelské testování. Proběhlo ve dvou kolech, alfa a beta, s celkem 89 participanty se zrakovým, pohybovým a kognitivním znevýhodněním, od dětí po dospělé.</p><p>Testování odhalilo řadu bariér, které se u každé skupiny projevovaly jinak. Nevidomí participanti nemohli ověřit, co Cori říká, a nejvíc je zasahovala chybná výslovnost a obsahové chyby. Lidé s vadou řeči a pohybovým znevýhodněním narazili na paradox přístupnosti: hlas nejvíc potřebují právě oni, a právě jim Cori rozuměla nejhůř. Pro děti s kognitivními obtížemi byla největší bariérou už samotná formulace dotazu a doptávání se u nich měnilo v nekonečné smyčky. Většina participantů navíc nevěděla, co Cori umí, a přenášela na ni očekávání z dalších AI nástrojů.</p><p>Hlouběji jsem zkoumala, co se děje s představou uživatelů o asistentce a s jejich důvěrou, když Cori zklame. Selhání nejvíc zasahovala ty, kdo chybu nemohli ověřit ani obejít, a část participantů hledala chybu u sebe. Výuková asistentka by proto měla ukázat, co umí i co neumí, říct, kde chyba vznikla, vzít ji na sebe a usnadnit ověření odpovědi, aby ověření ani vina nezůstaly na uživateli. Z výzkumu teď vzniká článek <em>Když AI asistent zklame: rozpad mentálního modelu hlasového AI asistenta a důvěry v něj u uživatelů s hendikepem</em>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/cori/cori-1.jpg",
+          "alt": "Koláž: okno chatu s asistentkou Cori nad sluneční soustavou, dívka s VR brýlemi a člověk na vozíku."
+        }
+      ]
     },
     {
       "id": "aspbelong-lina",
@@ -163,7 +183,12 @@ const projekty = {
       "specifikace": "AR hra, která posiluje sounáležitost ve třídě, 2025–2026",
       "role": "Facilitátorka, juniorní výzkumnice a Gender Equality Specialist",
       "text": "<p>Kam zmizela nová spolužačka Lina? Jen pár týdnů po nástupu do školy se z ničeho nic ztratí a celá třída se společně pouští do řešení této záhady. Žáci s mobily v ruce zkoumají v rozšířené realitě věci, které po ní zůstaly, řeší hádanky a v roleplayových sekcích si přehrávají zážitky, které s fiktivní spolužačkou zažili. V každé třídě se totiž najde nějaká Lina: spolužák nebo spolužačka, kterou nikdo doopravdy nezná a nevidí. Hra připomíná, že spousta věcí zůstává skrytá i v tom nejjasnějším světle, a nabízí způsob, jak Linu, i sebe navzájem, konečně objevit.</p><p>Izolace mezi mladými lidmi roste. Proto mezinárodní tým psychologů, umělců a vývojářů v projektu ASPbelong, financovaném z programu Horizon Europe, vytvořil <a href=\"https://aspbelong.com/cs/o-line/\" target=\"_blank\" rel=\"noopener\">Linu</a>: první AR hru navrženou pro celou třídu. Má posilovat pocit sounáležitosti a empatické klima a otevírat citlivá témata, jako je duševní zdraví nebo často neviditelné zážitky a situace, které mohou spolužáky a jejich chování ovlivňovat.</p><p>Účinnost hry ověřuje randomizovaná kontrolovaná studie se zhruba 3 000 žáky ve věku 12 až 14 let v Česku, Portugalsku a Velké Británii. Na české straně jsem facilitovala testování na téměř 25 brněnských základních školách, od prestižních po segregované. Právě zkušenost ze segregovaných škol mě později motivovala k založení <a href=\"projekt.html?id=doucko-na-pavlaci\">Doučka na Pavlači</a>.</p><p>Postupně se moje role rozšířila. V týmu datové analýzy jsem působila jako Gender Equality Specialist a hlídala, aby analýza nerozlišovala podle genderu tam, kde to nedává smysl, a naopak ho nepřehlížela tam, kde může dělat zásadní rozdíl. Podílela jsem se také na diseminaci výsledků. Měla jsem tak možnost si projít celý výzkumný cyklus, od terénu až po přenos do praxe.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/aspbelong-lina/aspbelong-lina-1.jpg",
+          "alt": "Koláž ke hře Lina: ruce s mobily, na kterých běží AR hra, kreslený zámek a sešit s náčrty."
+        }
+      ]
     },
     {
       "id": "pristupnost-kumst",
@@ -186,7 +211,12 @@ const projekty = {
       "nazev": "Worship Nature",
       "specifikace": "Benefiční kolážový merch pro environmentální neziskovky, 2025",
       "text": "<p>Worship Nature je projekt, který vznikl z vášně a propojuje kreativní tvorbu s environmentálním aktivismem. Série mých koláží na tričkách a samolepkách oslavuje krásu a posvátnost přírody, i když nás zrovna obklopuje betonová džungle města, a zároveň připomíná, jak naléhavě ji potřebujeme chránit. Výtěžek putoval environmentálním neziskovkám Arnika, Hnutí DUHA, WWF a Greenpeace a měnil tak obyčejnou koupi v malý, ale smysluplný příspěvek k ochraně přírody a klimatu.</p><p>Nejde jen o to poselství nosit, ale také ho žít. Proto jsem nechtěla vyrábět další a další trička, jejichž produkce přírodu jen dále zatěžuje. Používala jsem jen trička s certifikáty udržitelné a férové výroby, část motivů nabízela jako samotné printy na oblečení, které už lidé mají, a všechno tiskla vlastníma rukama. Vzniklo tak zhruba dvacet kusů.</p><p>Projekt teď odpočívá. Kvůli omezeným kapacitám a mým renesančním zájmům, kterých je opravdu hodně, jsem se k němu zatím nevrátila. Navázaly na něj ale koláže, které jsem vytvořila jako merch pro festival <a href=\"projekt.html?id=dobrobrno\">DobroBrno</a>, třeba na témata podporující romskou komunitu nebo komunitu expatů a migrantů. Jestli Worship Nature obnovím a rozšířím o další motivy pro další organizace, zatím zůstává přáním pro časy, kdy na něj budu mít víc prostoru. Víc o projektu najdeš na <a href=\"https://sites.google.com/view/worshipnature/domovsk%C3%A1-str%C3%A1nka\" target=\"_blank\" rel=\"noopener\">webu Worship Nature</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-1.jpg",
+          "alt": "Koláž: květiny, hmyz, houby a hory na černém pozadí, dole lidé v tričkách Worship Nature."
+        }
+      ]
     },
     {
       "id": "biomes",
@@ -200,7 +230,12 @@ const projekty = {
       "specifikace": "UX výzkum výukové VR aplikace pro kolaborativní výuku, 2024–2025",
       "role": "Výzkumnice",
       "text": "<p>Během okamžiku se přesunout od řeky v tropickém deštném lese ke slonům africkým v subtropech nebo z polárních ledovců na antarktickou výzkumnou stanici. Biomes je výuková VR aplikace na platformě eDIVE, ve které se spolužáci potkávají ve sdílené virtuální třídě a společně podnikají výpravy do podnebných pásů, které by v běžné výuce nebylo možné navštívit. Mohou tak jednotlivé pásy přímo srovnávat a na mapě světa k nim přiřazovat miniatury zvířat, která v nich žijí.</p><p>Cílem výzkumu bylo porozumět tomu, jak žáci tuto kolaborativní výuku ve virtuální realitě prožívají. Uživatelského testování se zúčastnilo 16 žáků brněnského gymnázia ve věku 12 až 15 let, kteří s aplikací pracovali ve čtyřčlenných skupinách v headsetech Meta Quest 2. Na testování navazovaly fokusní skupiny, jejichž data jsem zpracovala interpretativní fenomenologickou analýzou (IPA).</p><p>Žáky výuka ve VR bavila a měli pocit, že se naučili víc a látku si lépe zapamatují. Nejvíc oceňovali, že si podnebné pásy mohli zažít na vlastní kůži, „jako by tam byli“. Nejvíc je naopak frustrovala přílišná přesnost potřebná k umisťování miniatur zvířat na mapu světa a pevná vzdálenost tohoto úchopu. Mladší žáci byli více nadšení, deváťákům už úkoly připadaly příliš snadné a toužili po širších možnostech interakce.</p><p>Výzkum vznikl jako moje bakalářská práce a navázal na něj článek <em>Collaborative Immersive Virtual Environments in Geography Education on Climate Zones: A UX Case Study</em>, který <a href=\"https://www.mdpi.com/2220-9964/14/12/455\" target=\"_blank\" rel=\"noopener\">vyšel v roce 2025 v časopise ISPRS International Journal of Geo-Information</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/biomes/biomes-1.jpg",
+          "alt": "Koláž: titulní strana článku v časopise ISPRS Geo-Information nad scénou z virtuální reality, kde lidé stojí u mapy světa."
+        }
+      ]
     },
     {
       "id": "eat-pray-slay",
@@ -210,7 +245,12 @@ const projekty = {
       "nazev": "Eat, Pray, Slay",
       "specifikace": "Cyklus cestovatelských přednášek o Nepálu, 2024",
       "text": "<p>Omylem zabít komára uprostřed buddhistické púdži, oslavit největší hinduistický svátek Dashain s rodinou přítele nebo nahlédnout do nepálské porodnice, kde dítě nemusí dostat jméno hned a jeho první písmeno vybírá kněz podle astrologického kalendáře. Za tři měsíce v Nepálu, z toho tři týdny v ženském klášteře Ani Gompa, kde jsem učila malé mnišky angličtinu, jsem rozhodně nezačala rozumět všemu. Díky přátelům jsem ale mohla nahlédnout do žité reality alespoň některých Nepálců, a dokonce i do toho, jak mnišky přemýšlejí o randění a svých životních volbách. Takový přehršel emocí, podnětů, dojmů a informací jsem si nechtěla nechat jen pro sebe.</p><p>V cyklu přednášek Eat, Pray, Slay jsem během roku 2024 na zhruba deseti místech, od Filozofické fakulty MU přes základní školy až po Skautský institut v Praze, sdílela své zkušenosti s různým publikem: s přáteli, dalšími dobrodruhy, zájemci o nepálskou kulturu i se žáky, pro které byly přednášky lekcí o tom, že jiný kraj, jiný mrav. Naučila jsem se přitom zpracovat obrovské množství zážitků do strukturované a zajímavé přednášky, která se v nich neztrácí.</p><p>Na přednášky navázalo pozvání do podcastu (Vý)letový režim. V díle <em>Nepál – život v buddhistickém klášteře</em> jsem mluvila o každodenním životě malých mnišek, duchovní stránce Nepálu i o tipech pro cestovatele. <a href=\"https://open.spotify.com/episode/2nkTCbzYyRTsnfUh8bgxme\" target=\"_blank\" rel=\"noopener\">Poslechnout si ho můžete tady</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-1.jpg",
+          "alt": "Koláž z Nepálu: Himálaj, stúpa a chrámy, v popředí mnišky a lidé z cest."
+        }
+      ]
     },
     {
       "id": "sisterhood-ring",
@@ -281,7 +321,12 @@ const projekty = {
       "specifikace": "Volunteer tutoring for children in Brno's social housing, 2026–present",
       "role": "Initiator and coordinator",
       "text": "<p>Doučko na Pavlači is a volunteer programme responding to the structural segregation of Romani children in the Czech education system. It grew not only out of my fieldwork in the <a href=\"projekt.html?id=aspbelong-lina\">ASPbelong Lina</a> research project, where I saw first-hand how unequal the starting conditions in segregated schools are. I also attended debates with Romani mothers about school segregation and heard their needs first-hand. At those debates I also learned how much hostility towards Roma people persists among teachers and university students alike. How to lend a hand then seemed clear.</p><p>The project aims to support the everyday educational needs of specific children and families, to help build bridges between the Roma minority and the majority population, and to contribute to wider efforts to desegregate schools in the Brno-sever district. In its own small way, it tries to counterbalance the social inequalities people are born into, which shape which life paths open up to them and which stay closed.</p><p>University students visit the children directly in their social housing and tutor them one-on-one once a week. The first round brought together eight pairs, and three to four more join each semester, as many as the social workers' capacity allows. Not every pair lasts, but some do, and the programme has been very well received by social workers, volunteers and clients alike.</p><p>I designed the programme and coordinate it: I recruit the volunteers and manage the partnership with NK Pavlač, whose field social workers select the families and provide the training. Tutoring alone won't end segregation. But it is a concrete intervention that connects communities, gives children time and attention, and shows us volunteers the complexity of the poverty business up close.</p><p>Want to get involved? More information and the application form are on the <a href=\"https://sites.google.com/view/douckonapavlaci/\" target=\"_blank\" rel=\"noopener\">Doučko na Pavlači website</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/doucko-na-pavlaci/doucko-na-pavlaci-1.jpg",
+          "alt": "Collage: a girl in front of the open-air corridors of a Brno social housing block, wrapped in a blue snake, surrounded by handwritten red text."
+        }
+      ]
     },
     {
       "id": "dobrobrno",
@@ -294,7 +339,12 @@ const projekty = {
       "specifikace": "A one-day community charity festival, 2026",
       "role": "Initiator and coordinator",
       "text": "<p>DobroBrno was a one-day community festival that opened doors between Brno's communities at Co.Labs on 3 October 2026. Its main goal wasn't fundraising itself, but connecting people across communities and inspiring them to keep doing good. The spotlight was on communities that tend to find themselves on the margins of society: queer people, the Roma minority, people with disabilities, and expats and migrants. Proceeds of nearly 32,000 CZK went to the local nonprofits Místní Místním and <a href=\"projekt.html?id=doucko-na-pavlaci\">NK Pavlač</a>.</p><p>The daytime programme mixed workshops, theatre, debates and hands-on making. Part of it explored identity and disability: Q-hub ran a workshop on why diversity in society matters, Divadlo Zemětřes from Kociánka staged a play about how people with disabilities find their way through the confusing world of romantic relationships, and a performance offered a glimpse into everyday life with a disability. Another part turned to the city itself. A screening and debate looked at Brno's housing crisis, which hits Roma people the hardest, Alarm recorded its Moshpit podcast live, and the panel How to live as a foreigner in Brno gave the floor to people who have made the city their new home. Předvolební Guláš (Pre-election Goulash) then helped participants make an informed choice in the municipal elections held just a week later. To make sure people didn't just listen but actually connected, Balíček komunitní zodpovědnosti led a workshop on handling conflict in collectives, and plenty of creative activities brought complete strangers together. As evening fell, the festival turned into a charity techno event.</p><p>We designed the space to be truly open to everyone, with childcare, personal assistance, and an awareness and harm reduction team. A key element was the community board. It listed volunteer positions in Brno in a clear, simple way, but above all it gave people space to post their own ideas for community and social projects and find kindred spirits to make them happen.</p><p>Instead of a fixed, settled team, the festival was built on non-hierarchical activism. The community formed along the way: people joined and left, and many of us were only just getting to know each other. My task was to design a social architecture that would hold such a fluid group together and give everyone space to use their talents. I was in charge of the main coordination and production, but my responsibilities eventually reached into almost every corner of the organisation, from fundraising to technical production. Yet the festival would never have happened without everyone else's contributions, big and small.</p><p>DobroBrno has been my most complex design challenge so far. It showed me that design doesn't have to end with an interface or a product, and that you can just as well design a space where people learn to look out for one another. The first edition was a success, but it also showed us plenty of room for improvement. Whether the festival will happen again is still unclear, but a sizeable community of organisers keeps meeting, new ideas for smaller community projects keep coming up, and what holds it together is the wish to keep creating together.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/dobrobrno/dobrobrno-1.jpg",
+          "alt": "DobroTechno graphics: black-and-white posters reading DobroTechno, Ahoj and Workshop."
+        }
+      ]
     },
     {
       "id": "socialni-site-pro-mlade",
@@ -334,7 +384,12 @@ const projekty = {
       "specifikace": "UX research on a voice AI assistant for learning with interactive 3D models, 2025–2026",
       "role": "Researcher: research design and lead, analysis",
       "text": "<p>Rotate a cell, zoom into the solar system or explore a dog's skeleton. Interactive 3D models make learning more vivid, but for students with visual, motor or cognitive disabilities they often remain out of reach. In the <a href=\"https://www.muni.cz/vyzkum/projekty/74851\" target=\"_blank\" rel=\"noopener\">TWIST</a> project, the Department of Information and Library Studies at Masaryk University therefore worked with Lifeliqe on Cori, a voice assistant for the <a href=\"https://www.corinth3d.com/\" target=\"_blank\" rel=\"noopener\">Corinth</a> app. With Cori, students can control the models by voice and ask for information about them.</p><p>On the university side, I designed the research and led both the team of facilitators and the user testing itself. It ran in two rounds, alpha and beta, with a total of 89 participants with visual, motor and cognitive disabilities, from children to adults.</p><p>Testing revealed a range of barriers that played out differently for each group. Blind participants couldn't verify what Cori said, and were hit hardest by mispronunciation and content errors. People with speech impairments and motor disabilities ran into an accessibility paradox: they need voice the most, yet Cori understood them the least. For children with cognitive difficulties, the biggest barrier was formulating a question in the first place, and Cori's follow-up questions turned into endless loops. Most participants also didn't know what Cori could do and brought expectations from other AI tools.</p><p>I looked more deeply into what happens to users' understanding of the assistant and to their trust when Cori lets them down. Failures hit hardest those who couldn't verify or work around the error, and some participants looked for the fault in themselves. An educational assistant should therefore show what it can and can't do, say where an error came from, take responsibility for it and make answers easy to verify, so that neither verification nor blame is left to the user. A paper based on the research is now in progress: <em>When an AI Assistant Lets You Down: Breakdown of Mental Models of and Trust in a Voice AI Assistant among Users with Disabilities</em>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/cori/cori-1.jpg",
+          "alt": "Collage: a chat window with the assistant Cori above the solar system, a girl wearing a VR headset and a wheelchair user."
+        }
+      ]
     },
     {
       "id": "aspbelong-lina",
@@ -348,7 +403,12 @@ const projekty = {
       "specifikace": "An AR game that strengthens belonging in the classroom, 2025–2026",
       "role": "Facilitator, junior researcher and Gender Equality Specialist",
       "text": "<p>Where did Lina, the new girl in class, go? Just a few weeks after starting school, she vanishes out of nowhere, and the whole class sets out together to solve the mystery. With phones in hand, students explore the things she left behind in augmented reality, solve puzzles, and in role-play sections relive moments they shared with their fictional classmate. Because almost every class has its own Lina: a classmate nobody truly knows or sees. The game is a reminder that many things stay hidden even in the brightest light, and offers a way to finally discover Lina, and each other.</p><p>Isolation among young people is growing. That's why an international team of psychologists, artists and developers in the ASPbelong project, funded by Horizon Europe, created <a href=\"https://aspbelong.com/about-lina/\" target=\"_blank\" rel=\"noopener\">Lina</a>: the first AR game designed for a whole class. It aims to strengthen a sense of belonging and an empathetic class climate, and to open up sensitive topics such as mental health or the often invisible experiences and situations that can shape classmates and their behaviour.</p><p>The game's effectiveness is being tested in a randomised controlled trial with around 3,000 students aged 12 to 14 in the Czech Republic, Portugal and the UK. On the Czech side, I facilitated testing at almost 25 primary schools in Brno, from prestigious to segregated ones. It was my experience in segregated schools that later motivated me to found <a href=\"projekt.html?id=doucko-na-pavlaci\">Doučko na Pavlači</a>.</p><p>My role gradually expanded. In the data analysis team, I worked as a Gender Equality Specialist, making sure the analysis didn't split data by gender where it made no sense, and didn't overlook gender where it could make a crucial difference. I also contributed to disseminating the results. This gave me the chance to experience the whole research cycle, from fieldwork to putting findings into practice.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/aspbelong-lina/aspbelong-lina-1.jpg",
+          "alt": "Collage for the game Lina: hands holding phones running the AR game, a drawn padlock and a sketchbook."
+        }
+      ]
     },
     {
       "id": "pristupnost-kumst",
@@ -371,7 +431,12 @@ const projekty = {
       "nazev": "Worship Nature",
       "specifikace": "Charity collage merch for environmental nonprofits, 2025",
       "text": "<p>Worship Nature is a passion-driven project that merges creativity with environmental activism. Through a series of my collages on T-shirts and stickers, it celebrates the beauty and sacredness of the natural world, even when we are surrounded by the concrete jungle of the city, while raising awareness of the urgent need to protect it. The profits went to the environmental NGOs Arnika, Hnutí DUHA, WWF and Greenpeace, turning simple purchases into small but meaningful contributions to conservation and climate action.</p><p>It's not just about wearing a message, but about living one. That's why I didn't want to produce more and more T-shirts whose production only puts further strain on nature. I only used T-shirts certified for sustainable and fair production, offered some designs as standalone prints for clothes people already own, and printed everything by hand myself. The result was around twenty pieces.</p><p>The project is resting for now. With limited capacity and my many renaissance interests, I haven't returned to it yet. It did, however, continue in the collages I created as merch for the <a href=\"projekt.html?id=dobrobrno\">DobroBrno</a> festival, for example in support of the Roma community or the expat and migrant community. Whether I revive Worship Nature and expand it with new designs for other organisations remains a wish for times when I have more room for it. Find out more on the <a href=\"https://sites.google.com/view/worshipnature/domovsk%C3%A1-str%C3%A1nka\" target=\"_blank\" rel=\"noopener\">Worship Nature website</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-1.jpg",
+          "alt": "Collage: flowers, insects, mushrooms and mountains on a black background, with people wearing Worship Nature T-shirts at the bottom."
+        }
+      ]
     },
     {
       "id": "biomes",
@@ -385,7 +450,12 @@ const projekty = {
       "specifikace": "UX research on an educational VR app for collaborative learning, 2024–2025",
       "role": "Researcher",
       "text": "<p>Move in an instant from a tropical rainforest riverside to African elephants in the subtropics, or from polar icebergs to an Antarctic research station. Biomes is an educational VR app on the eDIVE platform where classmates meet in a shared virtual classroom and set off together on expeditions to climate zones that would be impossible to visit in a regular lesson. This lets them compare the zones directly and match miniatures of the animals that live there to the right places on a world map.</p><p>The aim of the research was to understand how students experience this kind of collaborative learning in virtual reality. User testing involved 16 students aged 12 to 15 from a grammar school in Brno, who worked with the app in groups of four using Meta Quest 2 headsets. Testing was followed by focus groups, whose data I analysed using interpretative phenomenological analysis (IPA).</p><p>Students enjoyed learning in VR and felt they had learned more and would remember it better. What they valued most was experiencing the climate zones first-hand, \"as if they were there\". What frustrated them most was the excessive precision needed to place the animal miniatures on the world map and the fixed distance of the grab. Younger students were more enthusiastic, while ninth graders found the tasks too easy and longed for wider possibilities of interaction.</p><p>The research started as my bachelor's thesis and led to the paper <em>Collaborative Immersive Virtual Environments in Geography Education on Climate Zones: A UX Case Study</em>, <a href=\"https://www.mdpi.com/2220-9964/14/12/455\" target=\"_blank\" rel=\"noopener\">published in 2025 in the ISPRS International Journal of Geo-Information</a>.</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/biomes/biomes-1.jpg",
+          "alt": "Collage: the first page of the paper in the ISPRS Journal of Geo-Information above a virtual reality scene with people standing around a world map."
+        }
+      ]
     },
     {
       "id": "eat-pray-slay",
@@ -395,7 +465,12 @@ const projekty = {
       "nazev": "Eat, Pray, Slay",
       "specifikace": "A series of travel talks about Nepal, 2024",
       "text": "<p>Accidentally killing a mosquito in the middle of a Buddhist puja, celebrating Dashain, the biggest Hindu festival, with my partner's family, or visiting a Nepali maternity ward, where a baby doesn't have to be named right away and the first letter of its name is chosen by a priest according to the astrological calendar. In three months in Nepal, three weeks of which I spent at the Ani Gompa nunnery teaching English to young nuns, I certainly didn't come to understand everything. But thanks to friends, I got a glimpse into the lived reality of at least some Nepalis, and even into how the nuns think about dating and their life choices. I didn't want to keep such an abundance of emotions, impressions and information to myself.</p><p>Throughout 2024, in the Eat, Pray, Slay talk series, I shared my experiences at around ten venues, from the Faculty of Arts at Masaryk University and primary schools to the Scout Institute (Skautský institut) in Prague, with all kinds of audiences: friends, fellow adventurers, people interested in Nepali culture, and pupils, for whom the talks were a lesson in how customs differ from place to place. Along the way, I learned to turn a huge amount of experience into a structured, engaging talk that doesn't get lost in it.</p><p>The talks led to an invitation to the podcast (Vý)letový režim. In the episode <em>Nepál – život v buddhistickém klášteře</em> (Nepal: Life in a Buddhist Monastery), I talked about the daily life of the young nuns, the spiritual side of Nepal and tips for travellers. <a href=\"https://open.spotify.com/episode/2nkTCbzYyRTsnfUh8bgxme\" target=\"_blank\" rel=\"noopener\">You can listen to it here</a> (in Czech only).</p>",
-      "obrazky": []
+      "obrazky": [
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-1.jpg",
+          "alt": "Collage from Nepal: the Himalayas, a stupa and temples, with nuns and people from my travels in the foreground."
+        }
+      ]
     },
     {
       "id": "sisterhood-ring",
