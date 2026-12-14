@@ -315,7 +315,7 @@ const projekty = {
       ],
       "nazev": "Výtah",
       "specifikace": "Performativní přednáška o noci a dni strávených ve výtahu, 2021",
-      "text": "<p>Bydlím ve městě. Ve městě plném lidí a chaosu, jehož jsem součástí. Pak jdu domů a nechávám se vynášet do svého osobního světa, světa, který není vázán na společenské konvence. A mezi tím je výtah, který nás jako nějaký Cháron přemísťuje z jednoho světa do druhého. Proplouvá kolem osobních světů lidí, abychom se o ně nemuseli zajímat. Co je nám po tom, jaké jsou životy, identity a nátury lidí, se kterými bydlíme? Doma chceme být sami sebou, maximálně s rodinou či spolubydlícími. Kdo jsou ti druzí, kteří chodí po chodbách a se kterými vždycky prohodíme jen nějakou slušnou frázi, aby se neřeklo, to už nás nezajímá.</p><p>A tak jsem si řekla, že chci trochu poznat, s kým vlastně bydlím, a přestat být ignorant, který radši jde po schodech, když vidí někoho čekat na výtah, aby se vyhnul trapným chvílím, z nichž přímo vyzařuje nezájem o toho druhého, a o půlnoci jsem se zavřela do výtahu.</p><p>Ve výtahu jsem strávila noc i následující den. Snažila jsem se spát na dece a budil mě každý zvuk, jezdila jsem nahoru a dolů a povídala si se sousedy, kteří nastupovali a vystupovali. Některé z nich moje chování znepokojilo a ptali se, jestli nemají zavolat policii, záchranku nebo mámě. Přišly i chvíle paniky, kdy se stěny ve tmě začaly přibližovat. Z krátkých setkání s opravářem, domovníkem, pánem v klobouku i sousedkou s kočárkem se ale postupně stávaly malé sousedské vztahy a nepřístupní sousedé se mi začali až překvapivě otevírat.</p><p>Celý zážitek jsem pak převyprávěla v performativní přednášce v ateliéru Environmentu na FaVU VUT a její záznam i překvapivý konec si můžete <a href=\"https://drive.google.com/file/d/1cuMtcToVMpraiQjwwxhOwrwelpDTa6QN/view\" target=\"_blank\" rel=\"noopener\">poslechnout zde</a>.</p>",
+      "text": "<p>Bydlím ve městě. Ve městě plném lidí a chaosu, jehož jsem součástí. Pak jdu domů a nechávám se vynášet do svého osobního světa, světa, který není vázán na společenské konvence. A mezi tím je výtah, který nás jako nějaký Cháron přemísťuje z jednoho světa do druhého. Proplouvá kolem osobních světů lidí, abychom se o ně nemuseli zajímat. Co je nám po tom, jaké jsou životy, identity a nátury lidí, se kterými bydlíme? Doma chceme být sami sebou, maximálně s rodinou či spolubydlícími. Kdo jsou ti druzí, kteří chodí po chodbách a se kterými vždycky prohodíme jen nějakou slušnou frázi, aby se neřeklo, to už nás nezajímá.</p><p>A tak jsem si řekla, že chci trochu poznat, s kým vlastně bydlím, a přestat být ignorant, který radši jde po schodech, když vidí někoho čekat na výtah, aby se vyhnul trapným chvílím, z nichž přímo vyzařuje nezájem o toho druhého, a o půlnoci jsem se zavřela do výtahu.</p><p>Ve výtahu jsem strávila noc i následující den. Snažila jsem se spát na dece a budil mě každý zvuk, jezdila jsem nahoru a dolů a povídala si se sousedy, kteří nastupovali a vystupovali. Některé z nich moje chování znepokojilo a ptali se, jestli nemají zavolat policii, záchranku nebo mámě. Přišly i chvíle paniky, kdy se stěny ve tmě začaly přibližovat. Z krátkých setkání s opravářem, domovníkem, pánem v klobouku i sousedkou s kočárkem se ale postupně stávaly malé sousedské vztahy a nepřístupní sousedé se mi začali až překvapivě otevírat.</p><p>Celý zážitek jsem pak převyprávěla v performativní přednášce v ateliéru Environmentu na FaVU VUT a její záznam i překvapivý konec si můžete <a href=\"https://youtu.be/Cdwwy-67z3M\" target=\"_blank\" rel=\"noopener\">poslechnout zde</a>.</p>",
       "obrazky": [
         {
           "src": "assets/projekty/vytah/vytah-1.jpg",
@@ -356,8 +356,12 @@ const projekty = {
       ],
       "videa": [
         {
-          "url": "https://drive.google.com/file/d/1altXPaXPnW1z6DAZLrxrSWsTQFdtr5lF/preview",
+          "url": "https://www.youtube-nocookie.com/embed/dK1204Hdg-E",
           "titulek": "Video z výtahu"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/Cdwwy-67z3M",
+          "titulek": "Záznam performativní přednášky Výtah"
         }
       ]
     },
@@ -609,7 +613,7 @@ const projekty = {
       ],
       "nazev": "Elevator",
       "specifikace": "A performative lecture about a night and a day spent in an elevator, 2021",
-      "text": "<p>I live in a city. A city full of people and chaos that I am part of. Then I go home and let myself be carried up into my own personal world, a world not bound by social conventions. And in between there is the elevator, which, like some Charon, ferries us from one world to the other. It floats past people's personal worlds so that we don't have to take an interest in them. What do we care about the lives, identities and natures of the people we live with? At home we want to be ourselves, at most with family or flatmates. Who the others are, the ones who walk the corridors and with whom we only ever exchange some polite phrase for the sake of it, no longer interests us.</p><p>So I told myself I wanted to get to know a little who I actually live with, and stop being the ignorant one who would rather take the stairs on seeing someone waiting for the elevator, just to avoid those awkward moments radiating indifference towards the other person, and at midnight I shut myself into the elevator.</p><p>I spent the night and the following day in the elevator. I tried to sleep on a blanket and woke at every sound, rode up and down and chatted with neighbours as they got on and off. Some of them were alarmed by my behaviour and asked whether they should call the police, an ambulance or my mum. There were moments of panic, too, when the walls began to close in in the dark. But brief encounters with a repairman, a caretaker, a man in a hat and a neighbour with a pram gradually turned into small neighbourly relationships, and once guarded neighbours began to open up to me in surprising ways.</p><p>I then retold the whole experience in a performative lecture in the Environment studio at the Faculty of Fine Arts, Brno University of Technology, and you can <a href=\"https://drive.google.com/file/d/1cuMtcToVMpraiQjwwxhOwrwelpDTa6QN/view\" target=\"_blank\" rel=\"noopener\">listen to its recording and surprising ending here</a>.</p>",
+      "text": "<p>I live in a city. A city full of people and chaos that I am part of. Then I go home and let myself be carried up into my own personal world, a world not bound by social conventions. And in between there is the elevator, which, like some Charon, ferries us from one world to the other. It floats past people's personal worlds so that we don't have to take an interest in them. What do we care about the lives, identities and natures of the people we live with? At home we want to be ourselves, at most with family or flatmates. Who the others are, the ones who walk the corridors and with whom we only ever exchange some polite phrase for the sake of it, no longer interests us.</p><p>So I told myself I wanted to get to know a little who I actually live with, and stop being the ignorant one who would rather take the stairs on seeing someone waiting for the elevator, just to avoid those awkward moments radiating indifference towards the other person, and at midnight I shut myself into the elevator.</p><p>I spent the night and the following day in the elevator. I tried to sleep on a blanket and woke at every sound, rode up and down and chatted with neighbours as they got on and off. Some of them were alarmed by my behaviour and asked whether they should call the police, an ambulance or my mum. There were moments of panic, too, when the walls began to close in in the dark. But brief encounters with a repairman, a caretaker, a man in a hat and a neighbour with a pram gradually turned into small neighbourly relationships, and once guarded neighbours began to open up to me in surprising ways.</p><p>I then retold the whole experience in a performative lecture in the Environment studio at the Faculty of Fine Arts, Brno University of Technology, and you can <a href=\"https://youtu.be/Cdwwy-67z3M\" target=\"_blank\" rel=\"noopener\">listen to its recording and surprising ending here</a>.</p>",
       "obrazky": [
         {
           "src": "assets/projekty/vytah/vytah-1.jpg",
@@ -650,8 +654,12 @@ const projekty = {
       ],
       "videa": [
         {
-          "url": "https://drive.google.com/file/d/1altXPaXPnW1z6DAZLrxrSWsTQFdtr5lF/preview",
+          "url": "https://www.youtube-nocookie.com/embed/dK1204Hdg-E",
           "titulek": "Video from the elevator"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/Cdwwy-67z3M",
+          "titulek": "Recording of the performative lecture Elevator"
         }
       ]
     },
