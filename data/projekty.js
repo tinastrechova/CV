@@ -265,6 +265,66 @@ const projekty = {
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-1.jpg",
           "alt": "Opice s mládětem na zábradlí nad chrámem Pašupatináth v Káthmándú, v pozadí zasněžené Himálaje a nápis Eat Pray Slay."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-2.jpg",
+          "alt": "Mladé mnišky si venku navzájem holí hlavy."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-3.jpg",
+          "alt": "Mladá mniška kreslí na tabuli zvířata s anglickými popisky."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-4.jpg",
+          "alt": "Mladé mnišky vynášejí přikrývky z malovaného sálu kláštera."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-5.jpg",
+          "alt": "Pět dětí v šedých uniformách pózuje u okenic jako kung-fu bojovníci."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-6.jpg",
+          "alt": "Starší muž mi během Dashainu dává na čelo červenou tiku."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-7.jpg",
+          "alt": "Společná fotka rodiny na růžovém koberci, já v červeném sárí."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-8.jpg",
+          "alt": "Žena v červeném sárí nanáší tiku."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-9.jpg",
+          "alt": "Se ženami a dívkami před cihlovým chrámem, všechny máme na čele tiku."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-10.jpg",
+          "alt": "S rodinou na zemi u zelené zdi válíme sladké kuličky."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-11.jpg",
+          "alt": "Terasovitá políčka a vesnice v kopcích."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-12.jpg",
+          "alt": "Vesnická kuchyně, u ohniště na zemi sedí lidé a vaří."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-13.jpg",
+          "alt": "Starší žena se dvěma dívkami a novorozenětem na rohoži u ohně."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-14.jpg",
+          "alt": "Trekaři s modlitebními praporky v sedle nad panoramatem Himálaje."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-15.jpg",
+          "alt": "Zasněžené vrcholky při východu slunce nad mraky."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-16.jpg",
+          "alt": "Ve žluté bundě u ledovcového jezera pod horami."
         }
       ]
     },
@@ -576,6 +636,66 @@ const projekty = {
         {
           "src": "assets/projekty/eat-pray-slay/eat-pray-slay-1.jpg",
           "alt": "A monkey with its baby on a railing above the Pashupatinath temple in Kathmandu, snowy Himalayas behind and the words Eat Pray Slay."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-2.jpg",
+          "alt": "Young nuns shaving each other’s heads outside."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-3.jpg",
+          "alt": "A young nun drawing animals with English labels on a whiteboard."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-4.jpg",
+          "alt": "Young nuns carrying bedding out of a painted monastery hall."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-5.jpg",
+          "alt": "Five children in grey uniforms striking kung-fu poses by the shutters."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-6.jpg",
+          "alt": "An older man putting a red tika on my forehead during Dashain."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-7.jpg",
+          "alt": "A family photo on a pink rug, me in a red sari."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-8.jpg",
+          "alt": "A woman in a red sari applying tika."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-9.jpg",
+          "alt": "Me with women and girls in front of a brick temple, all with tika on our foreheads."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-10.jpg",
+          "alt": "Me and the family rolling sweet balls on the floor by a green wall."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-11.jpg",
+          "alt": "Terraced fields and a village in the hills."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-12.jpg",
+          "alt": "A village kitchen where people sit cooking by a fire on the floor."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-13.jpg",
+          "alt": "An older woman with two girls and a newborn baby on a mat by the fire."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-14.jpg",
+          "alt": "Trekkers with prayer flags on a pass above a Himalayan panorama."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-15.jpg",
+          "alt": "Snowy peaks at sunrise above the clouds."
+        },
+        {
+          "src": "assets/projekty/eat-pray-slay/eat-pray-slay-16.jpg",
+          "alt": "Me in a yellow jacket by a glacial lake below the mountains."
         }
       ]
     },
