@@ -241,13 +241,16 @@
         next.classList.add('projekt-slider-sipka--vpred');
         next.innerHTML = '<span aria-hidden="true">›</span>';
         // Pozice jako kroužky (prázdný = další snímek, plný = aktuální); kliknutím se přejde na snímek.
+        // Tečky jsou v pásu uvnitř okénka; když se nevejdou (mobil), pás se posune tak, aby aktuální byla uprostřed.
         const tecky = el('div', 'projekt-slider-tecky');
+        const pas = el('div', 'projekt-slider-tecky-pas');
+        tecky.appendChild(pas);
         const tlacitkaTecek = polozky.map((_, j) => {
           const b = el('button', 'projekt-slider-tecka');
           b.type = 'button';
           b.setAttribute('aria-label', t.snimek(j + 1, polozky.length));
           b.addEventListener('click', () => ukaz(j));
-          tecky.appendChild(b);
+          pas.appendChild(b);
           return b;
         });
         // Pro čtečky obrazovky se změna snímku dál oznamuje textem.
@@ -261,14 +264,46 @@
           snimky.forEach((s, j) => {
             s.hidden = j !== aktualni;
             const iframe = s.querySelector('iframe');
-            if (iframe && j === aktualni && !iframe.src) iframe.src = iframe.dataset.src;
+            if (!iframe) return;
+            // Video se načte až při zobrazení; při odchodu ze snímku se odpojí, takže přestane hrát.
+            if (j === aktualni && !iframe.getAttribute('src')) iframe.src = iframe.dataset.src;
+            if (j !== aktualni && iframe.getAttribute('src')) iframe.removeAttribute('src');
           });
+          posunTecky();
           tlacitkaTecek.forEach((b, j) => {
             if (j === aktualni) b.setAttribute('aria-current', 'true');
             else b.removeAttribute('aria-current');
           });
           stav.textContent = t.snimek(aktualni + 1, polozky.length);
         }
+        function posunTecky() {
+          const sirka = tecky.clientWidth;
+          tecky.classList.remove('dalsi-vlevo', 'dalsi-vpravo');
+          if (!sirka || pas.scrollWidth <= sirka) { pas.style.transform = ''; return; }
+          const b = tlacitkaTecek[aktualni];
+          const stred = b.offsetLeft + b.offsetWidth / 2;
+          const maxPosun = pas.scrollWidth - sirka;
+          const posun = Math.max(0, Math.min(stred - sirka / 2, maxPosun));
+          pas.style.transform = `translateX(${-posun}px)`;
+          // Náznak, že tečky pokračují: okraj, za kterým jsou další, se rozplyne.
+          if (posun > 0) tecky.classList.add('dalsi-vlevo');
+          if (posun < maxPosun) tecky.classList.add('dalsi-vpravo');
+        }
+        window.addEventListener('resize', posunTecky);
+
+        // Swipe prstem (mobil a tablet): vodorovný tah o víc než 40 px přepne snímek.
+        let dotykX = null, dotykY = null;
+        okno.addEventListener('touchstart', e => {
+          dotykX = e.touches[0].clientX; dotykY = e.touches[0].clientY;
+        }, { passive: true });
+        okno.addEventListener('touchend', e => {
+          if (dotykX === null) return;
+          const dx = e.changedTouches[0].clientX - dotykX;
+          const dy = e.changedTouches[0].clientY - dotykY;
+          dotykX = null;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) ukaz(aktualni + (dx < 0 ? 1 : -1));
+        }, { passive: true });
+
         prev.addEventListener('click', () => ukaz(aktualni - 1));
         next.addEventListener('click', () => ukaz(aktualni + 1));
         region.addEventListener('keydown', e => {
