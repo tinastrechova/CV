@@ -141,9 +141,9 @@
     function renderMrizka(lang) {
       mrizka.innerHTML = '';
       const zvolene = [...vybrane].map(i => STITKY[lang][i]);
-      // Víc štítků najednou = projekt má aspoň jeden z vybraných.
+      // Víc štítků najednou = průnik: projekt musí mít všechny vybrané štítky.
       const seznam = projekty[lang].filter(p => p.id !== PINNED_ID &&
-        (zvolene.length === 0 || p.stitky.some(s => zvolene.includes(s))));
+        zvolene.every(s => p.stitky.includes(s)));
       seznam.forEach(p => {
         const li = el('li', 'projekty-mrizka-polozka');
         li.appendChild(karta(p, false));

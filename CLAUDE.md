@@ -53,7 +53,7 @@ Interaktivní inkluzivní životopis. Majitelka webu je designérka, ne program�
 
 ## Projekty
 
-* Pořadí v `data/projekty.js` = pořadí karet (nejnovější nahoře). Štítky se filtrují tak, že projekt musí mít aspoň jeden z vybraných.
+* Pořadí v `data/projekty.js` = pořadí karet (nejnovější nahoře). Štítky se filtrují průnikem: projekt musí mít všechny vybrané štítky.
 * Obrázky: `assets/projekty/<id>/<id>-1.jpg` (náhled), `-2.jpg`… (slider), v datech `obrazky: [{ src, alt }]`. Prázdné pole = zástupný obrázek s hvězdami. Videa (`videa: [{ url, titulek }]`, Drive odkaz `/preview`) jsou ve slideru za obrázky.
 * Státnicová karta `cesta-magistrem` je jen česky, bez štítků, připnutá nad filtry a v EN se nezobrazuje. Po státnicích ji smazat z dat a z `PINNED_ID` v `js/projekty.js`.
 
