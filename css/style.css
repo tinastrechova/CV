@@ -1287,7 +1287,6 @@ a.cv2-pub-title:hover {
 
 .projekt-karta-obrazek {
   aspect-ratio: 1 / 1;
-  border: 1px solid #000;
   overflow: hidden;
   background: #fff;
 }
@@ -1435,10 +1434,6 @@ a.cv2-pub-title:hover {
 /* Slider */
 .projekt-slider {
   margin: 0 0 32px 0;
-}
-
-.projekt-slider-okno {
-  border: 1px solid #000;
 }
 
 .projekt-snimek {

@@ -168,7 +168,8 @@ const projekty = {
         "UX",
         "AI",
         "Inkluze",
-        "EdTech"
+        "EdTech",
+        "XR"
       ],
       "nazev": "Cori: hlasový asistent pro přístupné vzdělávání",
       "specifikace": "UX výzkum hlasového AI asistenta ve výuce s interaktivními 3D modely, 2025–2026",
@@ -423,7 +424,8 @@ const projekty = {
         "UX",
         "AI",
         "Inclusion",
-        "EdTech"
+        "EdTech",
+        "XR"
       ],
       "nazev": "Cori: a voice assistant for accessible learning",
       "specifikace": "UX research on a voice AI assistant for learning with interactive 3D models, 2025–2026",
