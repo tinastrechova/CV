@@ -220,7 +220,8 @@ const projekty = {
         "Tranzitivní design",
         "Policy",
         "Výzkum",
-        "Spekulativní design"
+        "Spekulativní design",
+        "AI"
       ],
       "nazev": "Sociální sítě pro mladé, ne proti nim",
       "specifikace": "Transition design výzkum pro poslankyni Irenu Ferčíkovou Konečnou, 2026",
@@ -714,7 +715,8 @@ const projekty = {
         "Transition design",
         "Policy",
         "Research",
-        "Speculative design"
+        "Speculative design",
+        "AI"
       ],
       "nazev": "Social media for young people, not against them",
       "specifikace": "Transition design research for MP Irena Ferčíková Konečná, 2026",
