@@ -288,6 +288,10 @@ const projekty = {
         {
           "url": "https://drive.google.com/file/d/1jixyT_FAA8ijlHHP5VcQY7wuVhFNpaTK/preview",
           "titulek": "Videoscénáře The Sisterhood Ring"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/p9YSbk7mjHg",
+          "titulek": "Video k projektu The Sisterhood Ring"
         }
       ]
     },
@@ -595,6 +599,10 @@ const projekty = {
         {
           "url": "https://drive.google.com/file/d/1jixyT_FAA8ijlHHP5VcQY7wuVhFNpaTK/preview",
           "titulek": "The Sisterhood Ring video scenarios"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/p9YSbk7mjHg",
+          "titulek": "The Sisterhood Ring project video"
         }
       ]
     },
