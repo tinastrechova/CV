@@ -158,6 +158,18 @@ const projekty = {
         {
           "src": "assets/projekty/bibo/bibo-1.jpg",
           "alt": "Dvě ručně šité plyšové postavičky BíBo na oranžové posteli."
+        },
+        {
+          "src": "assets/projekty/bibo/bibo-2.jpg",
+          "alt": "Plakát BíBo: název projektu, autorky Tina Střechová, Adéla Kettner, Lenka Poledníková, Karolína Pirohová, Karolína Mráčková a Sára Šopíková, popis projektu, výzva „Pohodlně se usaď, zatřes plyšákem a poslouchej.“, kresba dvou plyšáků a QR kód."
+        },
+        {
+          "src": "assets/projekty/bibo/bibo-3.jpg",
+          "alt": "Kresby dvou plyšáků BíBo na modrém pozadí: nahoře modrá kočička a růžová postavička s rohy, dole spolu kreslí tužkami na papír."
+        },
+        {
+          "src": "assets/projekty/bibo/bibo-4.jpg",
+          "alt": "Citáty účastníků v bublině: „Byl to jako terapeutický nástroj, který tě nesoudí, jen poslouchá. A nedává rady, jen pokládá otázky, abys tu radu našel sám.“ „Když jsem věděla, že na něho nemám čas, tak jsem ho aspoň pozdravila. Nebyl mně lhostejnej.“ „Je rozdíl, když čteš otázky ze seznamu, a když u toho někoho držíš.“ „Určité časové úseky dne mají svoji rituálnost. A tím, že se tam objeví něco jiného, se člověk obohatí. Já vím, že je to možná smutné, ale i takováhle malá věc dokáže ten den proměnit.“ „Byla to týmová spolupráce. Seděli jsme u toho oba a odpovídali si každý jen ve své hlavě.“ „Pro někoho je hrozně těžké rozčlenit si otázku ‚chci mít dítě?‘ na ty malé kousky. Tohle funguje jako vnitřní list pro a proti, na základě kterého se člověk může posunout dál.“ „Jak mě to třesení vytáčelo, začal jsem přemýšlet nad sebou. Ptal jsem se sám sebe: proč mě takhle rozčiluje neživá věc? A jak bych pak zvládal, kdyby mě štvalo reálné dítě? Otevřelo to ve mně strach a nervozitu z toho, jestli budu dobrý táta.“ „Uvědomil jsem si ale, že to teoretizováním nevyřeším. Zda budu dobrý nebo špatný otec, se ukáže až v praxi s vlastním dítětem. Když jsem si tenhle původ své frustrace pojmenoval, hrozně se mi ulevilo.“"
         }
       ]
     },
@@ -234,19 +246,19 @@ const projekty = {
         },
         {
           "src": "assets/projekty/worship-nature/worship-nature-2.jpg",
-          "alt": "Pohled zezadu na člověka s krátkými vlasy, na zádech trička je malé logo Worship Nature."
-        },
-        {
-          "src": "assets/projekty/worship-nature/worship-nature-3.jpg",
-          "alt": "Žena s rukama za hlavou v tričku s velkou koláží: postava s květinami ve vlasech obklopená zvířaty, vodou a horami."
-        },
-        {
-          "src": "assets/projekty/worship-nature/worship-nature-4.jpg",
           "alt": "Dvě kamarádky v tričkách Worship Nature se smějí u stolního fotbálku pod vánočním stromkem."
         },
         {
-          "src": "assets/projekty/worship-nature/worship-nature-5.jpg",
+          "src": "assets/projekty/worship-nature/worship-nature-3.jpg",
           "alt": "Dvě kamarádky v tričkách Worship Nature v objetí, jedna posílá pusu, na zádech druhé je velká koláž."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-4.jpg",
+          "alt": "Pohled zezadu na člověka s krátkými vlasy, na zádech trička je malé logo Worship Nature."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-5.jpg",
+          "alt": "Žena s rukama za hlavou v tričku s velkou koláží: postava s květinami ve vlasech obklopená zvířaty, vodou a horami."
         }
       ]
     },
@@ -552,6 +564,18 @@ const projekty = {
         {
           "src": "assets/projekty/bibo/bibo-1.jpg",
           "alt": "Two hand-sewn BíBo plush figures on an orange bed."
+        },
+        {
+          "src": "assets/projekty/bibo/bibo-2.jpg",
+          "alt": "BíBo poster in Czech: the project title, the authors, a description of the project, the invitation “Sit back, shake the plush toy and listen.”, a drawing of the two plush toys and a QR code."
+        },
+        {
+          "src": "assets/projekty/bibo/bibo-3.jpg",
+          "alt": "Drawings of the two BíBo plush toys on a blue background: a blue cat and a pink horned figure at the top, drawing on paper together with pencils at the bottom."
+        },
+        {
+          "src": "assets/projekty/bibo/bibo-4.jpg",
+          "alt": "Participant quotes in Czech in a speech bubble, about BíBo working like a non-judgemental therapeutic tool that only asks questions, about everyday rituals, and about fears of becoming a good parent."
         }
       ]
     },
@@ -628,19 +652,19 @@ const projekty = {
         },
         {
           "src": "assets/projekty/worship-nature/worship-nature-2.jpg",
-          "alt": "A person with short hair seen from behind, with the small Worship Nature logo on the back of the T-shirt."
-        },
-        {
-          "src": "assets/projekty/worship-nature/worship-nature-3.jpg",
-          "alt": "A woman with her hands behind her head wearing a T-shirt with a large collage: a figure with flowers in her hair surrounded by animals, water and mountains."
-        },
-        {
-          "src": "assets/projekty/worship-nature/worship-nature-4.jpg",
           "alt": "Two friends in Worship Nature T-shirts laughing over a table football game under a Christmas tree."
         },
         {
-          "src": "assets/projekty/worship-nature/worship-nature-5.jpg",
+          "src": "assets/projekty/worship-nature/worship-nature-3.jpg",
           "alt": "Two friends in Worship Nature T-shirts hugging, one blowing a kiss, the other showing the large collage on her back."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-4.jpg",
+          "alt": "A person with short hair seen from behind, with the small Worship Nature logo on the back of the T-shirt."
+        },
+        {
+          "src": "assets/projekty/worship-nature/worship-nature-5.jpg",
+          "alt": "A woman with her hands behind her head wearing a T-shirt with a large collage: a figure with flowers in her hair surrounded by animals, water and mountains."
         }
       ]
     },
