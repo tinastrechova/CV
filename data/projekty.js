@@ -304,6 +304,14 @@ const projekty = {
         {
           "src": "assets/projekty/vylite-duse/vylite-duse-1.jpg",
           "alt": "Žena sedí ve žlutém křesle zády k nám a dívá se na zeď s otisky v prázdné staré místnosti."
+        },
+        {
+          "src": "assets/projekty/vylite-duse/vylite-duse-2.jpg",
+          "alt": "Na zdi visí tři pruhy papíru s hnědými otisky, uprostřed místnosti se při prezentaci směju a kolem stojí posluchači."
+        },
+        {
+          "src": "assets/projekty/vylite-duse/vylite-duse-3.jpg",
+          "alt": "Pohled shora přes trámy: prezentuji instalaci skupině posluchačů ve staré místnosti s kachlovou podlahou."
         }
       ]
     },
@@ -603,6 +611,14 @@ const projekty = {
         {
           "src": "assets/projekty/vylite-duse/vylite-duse-1.jpg",
           "alt": "A woman sits in a yellow armchair with her back to us, looking at a wall with imprints in an empty old room."
+        },
+        {
+          "src": "assets/projekty/vylite-duse/vylite-duse-2.jpg",
+          "alt": "Three strips of paper with brown imprints hang on the wall; I laugh in the middle of the room during the presentation, surrounded by listeners."
+        },
+        {
+          "src": "assets/projekty/vylite-duse/vylite-duse-3.jpg",
+          "alt": "View from above past a wooden beam: I present the installation to a group of listeners in an old room with a tiled floor."
         }
       ]
     },
