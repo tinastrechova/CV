@@ -1417,7 +1417,7 @@ a.cv2-pub-title:hover {
   margin-bottom: 28px;
 }
 
-/* Běžné projekty: obrázek nad nadpisem, zarovnaný vlevo s textem */
+/* Běžné projekty: obrázek nad nadpisem, na střed (text zůstává vlevo) */
 .projekt-hlavicka--obrazek-prvni .projekt-slider {
   order: -1;
   margin-bottom: 28px;
@@ -1425,7 +1425,7 @@ a.cv2-pub-title:hover {
 
 .projekt-hlavicka--obrazek-prvni .projekt-snimek {
   aspect-ratio: auto;
-  justify-content: flex-start;
+  justify-content: center;
 }
 
 .projekt-hlavicka--obrazek-prvni .projekt-snimek img {
@@ -1434,10 +1434,6 @@ a.cv2-pub-title:hover {
 
 .projekt-hlavicka--obrazek-prvni .projekt-snimek--video {
   aspect-ratio: 16 / 10;
-}
-
-.projekt-hlavicka--obrazek-prvni .projekt-slider-ovladani {
-  justify-content: flex-start;
 }
 
 .projekt-text {
