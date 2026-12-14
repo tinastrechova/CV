@@ -336,7 +336,7 @@ const projekty = {
       ],
       "nazev": "Portrét s ohledem na pozadí",
       "specifikace": "Videoportrét, přijímací úkol na FaVU VUT, 2021",
-      "text": "<p>Zadání znělo jasně: portrét v libovolném médiu, s ohledem na pozadí/kontext portrétovaného. Přišlo mi to vtipné a rozhodla jsem se ho tedy vzít doslova: celý jeden den jsem natáčela pozadí své maminky. Video vznikalo během covidu, kdy jsme žili na naší chatě. Doprovází ho písnička <em>Nejlíp je doma</em>, kterou maminka jako hudebnice nazpívala v mládí s kapelou Progress Pokrok a která tak vhodně odráží období plošné karantény.</p><p><a href=\"https://drive.google.com/file/d/1hQoPcR-IRayhtc0vQq8H_HBCatF0eonZ/view\" target=\"_blank\" rel=\"noopener\">Videoportrét si můžete prohlédnout tady</a>.</p>",
+      "text": "<p>Zadání znělo jasně: portrét v libovolném médiu, s ohledem na pozadí/kontext portrétovaného. Přišlo mi to vtipné a rozhodla jsem se ho tedy vzít doslova: celý jeden den jsem natáčela pozadí své maminky. Video vznikalo během covidu, kdy jsme žili na naší chatě. Doprovází ho písnička <em>Nejlíp je doma</em>, kterou maminka jako hudebnice nazpívala v mládí s kapelou Progress Pokrok a která tak vhodně odráží období plošné karantény.</p><p><a href=\"https://youtu.be/zgpaOnLpdv8\" target=\"_blank\" rel=\"noopener\">Videoportrét si můžete prohlédnout tady</a>.</p>",
       "obrazky": [
         {
           "src": "assets/projekty/portret/portret-1.jpg",
@@ -598,7 +598,7 @@ const projekty = {
       ],
       "nazev": "A Portrait with Regard to the Background",
       "specifikace": "Video portrait, admission assignment at the Faculty of Fine Arts, Brno University of Technology, 2021",
-      "text": "<p>The assignment was clear: a portrait in any medium, with regard to the sitter's background/context. In Czech, the word for background, <em>pozadí</em>, also means a butt. I found it funny, so I decided to take it literally: for one whole day, I filmed my mum's behind. The video was made during COVID, when we were living at our country cottage. It is set to the song <em>Nejlíp je doma</em> (There Is No Place Like Home), which my mum, a musician, recorded in her youth with the band Progress Pokrok, and which fittingly reflects the period of nationwide lockdown.</p><p><a href=\"https://drive.google.com/file/d/1hQoPcR-IRayhtc0vQq8H_HBCatF0eonZ/view\" target=\"_blank\" rel=\"noopener\">You can watch the video portrait here</a>.</p>",
+      "text": "<p>The assignment was clear: a portrait in any medium, with regard to the sitter's background/context. In Czech, the word for background, <em>pozadí</em>, also means a butt. I found it funny, so I decided to take it literally: for one whole day, I filmed my mum's behind. The video was made during COVID, when we were living at our country cottage. It is set to the song <em>Nejlíp je doma</em> (There Is No Place Like Home), which my mum, a musician, recorded in her youth with the band Progress Pokrok, and which fittingly reflects the period of nationwide lockdown.</p><p><a href=\"https://youtu.be/zgpaOnLpdv8\" target=\"_blank\" rel=\"noopener\">You can watch the video portrait here</a>.</p>",
       "obrazky": [
         {
           "src": "assets/projekty/portret/portret-1.jpg",
