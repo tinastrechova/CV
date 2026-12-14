@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="assets/Logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projekty — MarTina Střechová</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Přeskočit na obsah / Skip to content</a>
+
+  <header id="site-header">
+    <button id="menu-btn" aria-label="Otevřít menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <a href="index.html" class="header-logo">
+      <img src="assets/podpis.jpg" alt="Podpis" height="50">
+    </a>
+
+    <div class="lang-switcher">
+      <button id="lang-toggle" aria-label="Přepnout jazyk">CZ</button>
+    </div>
+  </header>
+
+  <img class="deco-stars deco-stars--top" src="assets/stars.png" alt="">
+
+  <div id="menu-overlay" role="dialog" aria-modal="true" aria-label="Navigace" aria-hidden="true">
+    <nav class="menu-nav">
+      <a href="index.html" class="menu-item menu-item--home">
+        <img src="assets/Home.svg" alt="Domů">
+      </a>
+      <a href="cv.html" class="menu-item">CV</a>
+      <a href="projekty.html" class="menu-item" data-cz="Projekty" data-en="Projects">Projekty</a>
+      <a href="contacts.html" class="menu-item" data-cz="Kontakty" data-en="Contacts">Kontakty</a>
+    </nav>
+  </div>
+
+  <div id="projekty-header">
+    <h1 id="projekty-title" data-cz="Projekty" data-en="Projects">Projekty</h1>
+  </div>
+
+  <span id="main-content"></span>
+  <main id="projekty">
+    <div id="projekty-pinned"></div>
+
+    <div id="projekty-filtry" role="group" aria-labelledby="projekty-filtry-label">
+      <p id="projekty-filtry-label" class="visually-hidden" data-cz="Filtrovat projekty podle štítků" data-en="Filter projects by tag">Filtrovat projekty podle štítků</p>
+    </div>
+
+    <p id="projekty-pocet" class="visually-hidden" role="status" aria-live="polite"></p>
+
+    <ul id="projekty-mrizka" class="projekty-mrizka"></ul>
+    <p id="projekty-prazdne" hidden data-cz="Žádný projekt neodpovídá vybraným štítkům." data-en="No project matches the selected tags.">Žádný projekt neodpovídá vybraným štítkům.</p>
+  </main>
+
+  <footer id="site-footer">
+    <p>© MarTina Střechová 2026</p>
+  </footer>
+
+  <script src="data/projekty.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projekty.js"></script>
+
+</body>
+</html>

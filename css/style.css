@@ -1205,3 +1205,417 @@ a.cv2-pub-title:hover {
   outline: 2px solid #fff;
   outline-offset: 2px;
 }
+
+/* ══════════ Projekty ══════════ */
+#projekty-header {
+  text-align: center;
+  margin: 150px 0 20px 0;
+}
+
+#projekty-title {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 120px;
+  font-weight: 700;
+  line-height: 1;
+  margin: 0;
+  display: inline-block;
+}
+
+#projekty {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px 80px;
+  box-sizing: border-box;
+}
+
+/* Filtry */
+#projekty-filtry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 40px 0;
+}
+
+.projekt-filtr {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 6px 14px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.projekt-filtr[aria-pressed="true"] {
+  background: #000;
+  color: #fff;
+}
+
+.projekt-filtr:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Mřížka karet: 3 / 2 / 1 sloupec */
+.projekty-mrizka {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 32px;
+}
+
+.projekty-mrizka-polozka {
+  display: flex;
+}
+
+.projekt-karta {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: #000;
+  text-decoration: none;
+}
+
+.projekt-karta:hover .projekt-karta-nazev {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.projekt-karta-obrazek {
+  aspect-ratio: 4 / 3;
+  border: 1px solid #000;
+  overflow: hidden;
+  background: #fff;
+}
+
+.projekt-karta-obrazek img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Zástupný obrázek, dokud nejsou fotky */
+.projekt-zastupny {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projekt-karta-obrazek .projekt-zastupny-hvezdy,
+.projekt-zastupny .projekt-zastupny-hvezdy {
+  width: 40%;
+  height: auto;
+  object-fit: contain;
+}
+
+.projekt-karta-nazev {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 14px 0 4px 0;
+  line-height: 1.3;
+}
+
+.projekt-karta-spec {
+  font-size: 14px;
+  font-style: italic;
+  margin: 0 0 10px 0;
+  line-height: 1.5;
+}
+
+.projekt-stitky {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.projekt-stitek {
+  border: 1px solid #000;
+  padding: 2px 10px;
+  font-size: 13px;
+}
+
+#projekty-prazdne {
+  font-size: 16px;
+}
+
+/* Připnutá státnicová karta */
+#projekty-pinned {
+  margin-bottom: 48px;
+}
+
+.projekt-karta--pinned {
+  flex-direction: row;
+  gap: 32px;
+  align-items: center;
+  border: 2px solid #000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.projekt-karta--pinned .projekt-karta-obrazek {
+  flex: 0 0 240px;
+}
+
+.projekt-karta--pinned .projekt-karta-nazev {
+  margin-top: 0;
+}
+
+.projekt-karta-pripnuto {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 6px 0;
+}
+
+/* Detail projektu */
+#projekt-detail {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 150px 20px 80px;
+  box-sizing: border-box;
+}
+
+.projekt-zpet {
+  display: inline-block;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+.projekt-zpet:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.projekt-nazev {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 12px 0;
+}
+
+.projekt-spec {
+  font-size: 18px;
+  font-style: italic;
+  margin: 0 0 8px 0;
+}
+
+.projekt-role {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+}
+
+#projekt-obsah > .projekt-stitky {
+  margin-bottom: 28px;
+}
+
+.projekt-text {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.projekt-text p {
+  margin: 0 0 1em 0;
+}
+
+.projekt-text a {
+  color: #000;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.projekt-text ul {
+  margin: 0 0 1em 0;
+  padding-left: 1.2em;
+}
+
+/* Slider */
+.projekt-slider {
+  margin: 0 0 32px 0;
+}
+
+.projekt-slider-okno {
+  border: 1px solid #000;
+}
+
+.projekt-snimek {
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.projekt-snimek[hidden] {
+  display: none;
+}
+
+.projekt-snimek img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.projekt-snimek iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.projekt-slider-ovladani {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.projekt-slider-sipka {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.projekt-slider-sipka:hover {
+  background: #000;
+  color: #fff;
+}
+
+.projekt-slider-stav {
+  margin: 0;
+  font-size: 14px;
+  min-width: 4em;
+  text-align: center;
+}
+
+/* Státnicová karta: mezinadpisy a rozbalovací reflexe (jako v CV) */
+.projekt-mezinadpis {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 40px 0 16px 0;
+  border-bottom: 2px solid #000;
+  padding-bottom: 8px;
+}
+
+.projekt-rozbalovaci {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.projekt-rozbalovaci-nadpis {
+  margin: 0;
+  font-size: 16px;
+}
+
+.projekt-rozbalovaci-tlacitko {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 12px 0;
+  text-align: left;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  cursor: pointer;
+}
+
+.projekt-rozbalovaci-sipka {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 20px;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.projekt-rozbalovaci-sipka::before {
+  content: "›";
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.projekt-rozbalovaci-polozka.open .projekt-rozbalovaci-sipka::before {
+  transform: rotate(90deg);
+}
+
+.projekt-rozbalovaci-telo {
+  padding: 0 0 12px 26px;
+}
+
+/* Focus styly */
+.projekt-filtr:focus-visible,
+.projekt-karta:focus-visible,
+.projekt-zpet:focus-visible,
+.projekt-slider-sipka:focus-visible,
+.projekt-rozbalovaci-tlacitko:focus-visible,
+.projekt-text a:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+/* Tablet: 2 sloupce */
+@media (min-width: 481px) and (max-width: 1024px) {
+  .projekty-mrizka {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #projekty-title {
+    font-size: 90px;
+  }
+}
+
+/* Mobil: 1 sloupec */
+@media (max-width: 480px) {
+  .projekty-mrizka {
+    grid-template-columns: 1fr;
+  }
+  #projekty-title {
+    font-size: 60px;
+  }
+  #projekty {
+    padding: 40px 16px 60px;
+  }
+  .projekt-karta--pinned {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .projekt-karta--pinned .projekt-karta-obrazek {
+    flex: none;
+  }
+  .projekt-karta--pinned .projekt-karta-nazev {
+    margin-top: 14px;
+  }
+  #projekt-detail {
+    padding: 130px 16px 60px;
+  }
+  .projekt-nazev {
+    font-size: 32px;
+  }
+  .projekt-spec {
+    font-size: 16px;
+  }
+  .projekt-rozbalovaci-telo {
+    padding-left: 0;
+  }
+}

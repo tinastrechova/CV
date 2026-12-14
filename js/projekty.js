@@ -1,0 +1,346 @@
+// ── Projekty: přehled (projekty.html) a detail (projekt.html?id=…) ──
+// Data jsou v data/projekty.js. Jazyk a menu řeší js/main.js.
+
+(function () {
+  if (typeof projekty === 'undefined') return;
+
+  const PINNED_ID = 'cesta-magistrem'; // dočasná státnicová karta, po státnicích smazat
+
+  const UI = {
+    cz: {
+      vse: 'Vše',
+      pocet: n => n === 1 ? 'Zobrazen 1 projekt' : (n >= 2 && n <= 4 ? `Zobrazeny ${n} projekty` : `Zobrazeno ${n} projektů`),
+      titulekPrehled: 'Projekty — MarTina Střechová',
+      role: 'Role',
+      stitky: 'Štítky',
+      galerie: 'Galerie projektu',
+      predchozi: 'Předchozí obrázek',
+      dalsi: 'Další obrázek',
+      snimek: (i, n) => `${i} z ${n}`,
+      nenalezeno: 'Projekt nebyl nalezen.',
+      pripnuto: 'Připnuto'
+    },
+    en: {
+      vse: 'All',
+      pocet: n => n === 1 ? '1 project shown' : `${n} projects shown`,
+      titulekPrehled: 'Projects — MarTina Střechová',
+      role: 'Role',
+      stitky: 'Tags',
+      galerie: 'Project gallery',
+      predchozi: 'Previous image',
+      dalsi: 'Next image',
+      snimek: (i, n) => `${i} of ${n}`,
+      nenalezeno: 'Project not found.',
+      pripnuto: 'Pinned'
+    }
+  };
+
+  // Projekt v daném jazyce; když chybí (státnicová karta je jen česky), vrátí českou verzi.
+  function najdiProjekt(id, lang) {
+    return projekty[lang].find(p => p.id === id) || projekty.cz.find(p => p.id === id) || null;
+  }
+
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function nahledovyObrazek(projekt) {
+    const wrap = el('div', 'projekt-karta-obrazek');
+    if (projekt.obrazky && projekt.obrazky.length) {
+      const img = document.createElement('img');
+      img.src = projekt.obrazky[0].src;
+      img.alt = ''; // název projektu je hned pod obrázkem, náhled je v kartě dekorativní
+      img.loading = 'lazy';
+      wrap.appendChild(img);
+    } else {
+      wrap.classList.add('projekt-zastupny');
+      wrap.appendChild(zastupnyObsah());
+    }
+    return wrap;
+  }
+
+  function zastupnyObsah() {
+    const img = document.createElement('img');
+    img.src = 'assets/stars.png';
+    img.alt = '';
+    img.className = 'projekt-zastupny-hvezdy';
+    return img;
+  }
+
+  function seznamStitku(stitky, cls) {
+    const ul = el('ul', cls);
+    stitky.forEach(s => ul.appendChild(el('li', 'projekt-stitek', s)));
+    return ul;
+  }
+
+  // ══════════ Přehled projektů ══════════
+  const mrizka = document.getElementById('projekty-mrizka');
+  if (mrizka) {
+    const filtryBox = document.getElementById('projekty-filtry');
+    const pinnedBox = document.getElementById('projekty-pinned');
+    const pocetBox  = document.getElementById('projekty-pocet');
+    const prazdne   = document.getElementById('projekty-prazdne');
+
+    // Seznam štítků v pevném pořadí; vybrané se pamatují podle pořadí (nezávisle na jazyce).
+    const STITKY = {
+      cz: ['Výzkum', 'UX', 'XR', 'EdTech', 'Inkluze', 'Komunita', 'Spekulativní design', 'Tranzitivní design', 'AI', 'Policy', 'Prototyp', 'Umění', 'Sociální inovace'],
+      en: ['Research', 'UX', 'XR', 'EdTech', 'Inclusion', 'Community', 'Speculative design', 'Transition design', 'AI', 'Policy', 'Prototype', 'Art', 'Social innovation']
+    };
+    const vybrane = new Set(); // indexy do STITKY
+
+    function renderFiltry(lang) {
+      filtryBox.querySelectorAll('button').forEach(b => b.remove());
+
+      const vse = el('button', 'projekt-filtr projekt-filtr--vse', UI[lang].vse);
+      vse.type = 'button';
+      vse.setAttribute('aria-pressed', String(vybrane.size === 0));
+      vse.addEventListener('click', () => {
+        vybrane.clear();
+        aktualizuj(lang);
+      });
+      filtryBox.appendChild(vse);
+
+      STITKY[lang].forEach((nazev, i) => {
+        const b = el('button', 'projekt-filtr', nazev);
+        b.type = 'button';
+        b.dataset.index = i;
+        b.setAttribute('aria-pressed', String(vybrane.has(i)));
+        b.addEventListener('click', () => {
+          vybrane.has(i) ? vybrane.delete(i) : vybrane.add(i);
+          aktualizuj(lang);
+        });
+        filtryBox.appendChild(b);
+      });
+    }
+
+    function aktualizuj(lang) {
+      filtryBox.querySelector('.projekt-filtr--vse').setAttribute('aria-pressed', String(vybrane.size === 0));
+      filtryBox.querySelectorAll('.projekt-filtr[data-index]').forEach(b => {
+        b.setAttribute('aria-pressed', String(vybrane.has(Number(b.dataset.index))));
+      });
+      renderMrizka(lang);
+    }
+
+    function karta(projekt, pinned) {
+      const a = el('a', 'projekt-karta' + (pinned ? ' projekt-karta--pinned' : ''));
+      a.href = 'projekt.html?id=' + encodeURIComponent(projekt.id);
+      a.appendChild(nahledovyObrazek(projekt));
+      const txt = el('div', 'projekt-karta-text');
+      if (pinned) txt.appendChild(el('p', 'projekt-karta-pripnuto', UI.cz.pripnuto));
+      txt.appendChild(el('h2', 'projekt-karta-nazev', projekt.nazev));
+      txt.appendChild(el('p', 'projekt-karta-spec', projekt.specifikace));
+      if (projekt.stitky.length) txt.appendChild(seznamStitku(projekt.stitky, 'projekt-stitky'));
+      a.appendChild(txt);
+      return a;
+    }
+
+    function renderMrizka(lang) {
+      mrizka.innerHTML = '';
+      const zvolene = [...vybrane].map(i => STITKY[lang][i]);
+      // Víc štítků najednou = projekt má aspoň jeden z vybraných.
+      const seznam = projekty[lang].filter(p => p.id !== PINNED_ID &&
+        (zvolene.length === 0 || p.stitky.some(s => zvolene.includes(s))));
+      seznam.forEach(p => {
+        const li = el('li', 'projekty-mrizka-polozka');
+        li.appendChild(karta(p, false));
+        mrizka.appendChild(li);
+      });
+      prazdne.hidden = seznam.length > 0;
+      pocetBox.textContent = UI[lang].pocet(seznam.length);
+    }
+
+    function renderPinned(lang) {
+      pinnedBox.innerHTML = '';
+      // Státnicová karta je jen česky, v angličtině se nezobrazuje.
+      const p = projekty[lang].find(x => x.id === PINNED_ID);
+      if (p) {
+        pinnedBox.appendChild(karta(p, true));
+        pinnedBox.lang = 'cs';
+      }
+    }
+
+    function renderPrehled(lang) {
+      renderPinned(lang);
+      renderFiltry(lang);
+      renderMrizka(lang);
+      document.title = UI[lang].titulekPrehled;
+    }
+
+    renderPrehled(currentLang);
+    const origSetLang = setLang;
+    setLang = function (lang) {
+      origSetLang(lang);
+      renderPrehled(lang);
+    };
+  }
+
+  // ══════════ Detail projektu ══════════
+  const obsah = document.getElementById('projekt-obsah');
+  if (obsah) {
+    const id = new URLSearchParams(window.location.search).get('id');
+
+    function slider(projekt, lang) {
+      const t = UI[lang];
+      const polozky = [];
+      (projekt.obrazky || []).forEach(o => polozky.push({ typ: 'obrazek', src: o.src, alt: o.alt }));
+      (projekt.videa || []).forEach(v => polozky.push({ typ: 'video', url: v.url, titulek: v.titulek }));
+      if (polozky.length === 0) polozky.push({ typ: 'zastupny' });
+
+      const region = el('section', 'projekt-slider');
+      region.setAttribute('aria-roledescription', lang === 'cz' ? 'galerie' : 'carousel');
+      region.setAttribute('aria-label', t.galerie);
+
+      const okno = el('div', 'projekt-slider-okno');
+      const snimky = polozky.map((p, i) => {
+        const s = el('div', 'projekt-snimek');
+        s.setAttribute('role', 'group');
+        s.setAttribute('aria-roledescription', lang === 'cz' ? 'snímek' : 'slide');
+        s.setAttribute('aria-label', t.snimek(i + 1, polozky.length));
+        if (p.typ === 'obrazek') {
+          const img = document.createElement('img');
+          img.src = p.src;
+          img.alt = p.alt || '';
+          s.appendChild(img);
+        } else if (p.typ === 'video') {
+          const iframe = document.createElement('iframe');
+          iframe.dataset.src = p.url; // načte se až při zobrazení
+          iframe.title = p.titulek;
+          iframe.allow = 'autoplay; fullscreen';
+          iframe.setAttribute('allowfullscreen', '');
+          s.appendChild(iframe);
+          s.classList.add('projekt-snimek--video');
+        } else {
+          s.classList.add('projekt-zastupny');
+          s.appendChild(zastupnyObsah());
+        }
+        okno.appendChild(s);
+        return s;
+      });
+      region.appendChild(okno);
+
+      if (polozky.length > 1) {
+        let aktualni = 0;
+        const ovladani = el('div', 'projekt-slider-ovladani');
+        const prev = el('button', 'projekt-slider-sipka');
+        prev.type = 'button';
+        prev.setAttribute('aria-label', t.predchozi);
+        prev.innerHTML = '<span aria-hidden="true">‹</span>';
+        const next = el('button', 'projekt-slider-sipka');
+        next.type = 'button';
+        next.setAttribute('aria-label', t.dalsi);
+        next.innerHTML = '<span aria-hidden="true">›</span>';
+        const stav = el('p', 'projekt-slider-stav');
+        stav.setAttribute('aria-live', 'polite');
+        ovladani.append(prev, stav, next);
+        region.appendChild(ovladani);
+
+        function ukaz(i) {
+          aktualni = (i + polozky.length) % polozky.length;
+          snimky.forEach((s, j) => {
+            s.hidden = j !== aktualni;
+            const iframe = s.querySelector('iframe');
+            if (iframe && j === aktualni && !iframe.src) iframe.src = iframe.dataset.src;
+          });
+          stav.textContent = t.snimek(aktualni + 1, polozky.length);
+        }
+        prev.addEventListener('click', () => ukaz(aktualni - 1));
+        next.addEventListener('click', () => ukaz(aktualni + 1));
+        region.addEventListener('keydown', e => {
+          if (e.target.tagName === 'IFRAME') return;
+          if (e.key === 'ArrowLeft')  { e.preventDefault(); ukaz(aktualni - 1); }
+          if (e.key === 'ArrowRight') { e.preventDefault(); ukaz(aktualni + 1); }
+        });
+        ukaz(0);
+      } else {
+        const iframe = okno.querySelector('iframe');
+        if (iframe) iframe.src = iframe.dataset.src;
+      }
+      return region;
+    }
+
+    // Rozbalovací sekce (stejné chování jako v CV): tlačítko se šipkou, výchozí stav sbalený.
+    function rozbalovaci(polozky) {
+      const ul = el('ul', 'projekt-rozbalovaci');
+      polozky.forEach((r, i) => {
+        const li = el('li', 'projekt-rozbalovaci-polozka');
+        const h3 = el('h3', 'projekt-rozbalovaci-nadpis');
+        const btn = el('button', 'projekt-rozbalovaci-tlacitko');
+        btn.type = 'button';
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-controls', 'reflexe-' + i);
+        btn.appendChild(el('span', 'projekt-rozbalovaci-sipka'));
+        btn.appendChild(el('span', 'projekt-rozbalovaci-text', r.nazev));
+        h3.appendChild(btn);
+        const body = el('div', 'projekt-rozbalovaci-telo projekt-text');
+        body.id = 'reflexe-' + i;
+        body.hidden = true;
+        body.innerHTML = r.text;
+        btn.addEventListener('click', () => {
+          const open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          li.classList.toggle('open', !open);
+          body.hidden = open;
+        });
+        li.append(h3, body);
+        ul.appendChild(li);
+      });
+      return ul;
+    }
+
+    function renderDetail(lang) {
+      const t = UI[lang];
+      const projekt = id ? najdiProjekt(id, lang) : null;
+      obsah.innerHTML = '';
+      if (!projekt) {
+        obsah.appendChild(el('h1', 'projekt-nazev', t.nenalezeno));
+        document.title = t.titulekPrehled;
+        return;
+      }
+      // Projekt bez překladu (státnicová karta) zůstává česky.
+      const jeCesky = !projekty[lang].some(p => p.id === projekt.id) || lang === 'cz';
+      obsah.lang = jeCesky ? 'cs' : 'en';
+
+      obsah.appendChild(el('h1', 'projekt-nazev', projekt.nazev));
+      obsah.appendChild(el('p', 'projekt-spec', projekt.specifikace));
+      if (projekt.role) {
+        const role = el('p', 'projekt-role');
+        role.appendChild(el('strong', '', t.role + ': '));
+        role.appendChild(document.createTextNode(projekt.role));
+        obsah.appendChild(role);
+      }
+      if (projekt.stitky.length) {
+        const s = seznamStitku(projekt.stitky, 'projekt-stitky');
+        s.setAttribute('aria-label', t.stitky);
+        obsah.appendChild(s);
+      }
+      obsah.appendChild(slider(projekt, lang));
+
+      if (projekt.text) {
+        const text = el('div', 'projekt-text');
+        text.innerHTML = projekt.text;
+        obsah.appendChild(text);
+      }
+      (projekt.sekce || []).forEach(sekce => {
+        obsah.appendChild(el('h2', 'projekt-mezinadpis', sekce.nadpis));
+        if (sekce.text) {
+          const text = el('div', 'projekt-text');
+          text.innerHTML = sekce.text;
+          obsah.appendChild(text);
+        }
+        if (sekce.rozbalovaci && sekce.rozbalovaci.length) obsah.appendChild(rozbalovaci(sekce.rozbalovaci));
+      });
+
+      document.title = projekt.nazev + ' — MarTina Střechová';
+    }
+
+    renderDetail(currentLang);
+    const origSetLang = setLang;
+    setLang = function (lang) {
+      origSetLang(lang);
+      renderDetail(lang);
+    };
+  }
+})();
